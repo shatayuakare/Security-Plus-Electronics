@@ -1,7 +1,7 @@
 import { Clock, Mail, MapPin, MessageSquare, Phone } from "lucide-react";
 import { lazy } from "react";
 import { Link } from "react-router-dom";
-import { companytData } from "../../utils/Constant";
+import { companyData } from "../../utils/Constant";
 import SectionHeading from "../SectionHeading";
 const CorporateContactForm = lazy(() => import("./CorporateContactForm"));
 
@@ -36,7 +36,7 @@ const OurLocation = ({ contactData, setToastMessage, setShowroomModalOpen }) => 
                                     Physical Address
                                 </h4>
                                 <p className="text-xs text-slate-500 leading-relaxed font-sans whitespace-pre-line">
-                                    {companytData.address.landmark} {" "}{companytData.address.street} {" "}{companytData.address.city}{" - "} {companytData.address.pin}
+                                    {companyData.address.landmark} {" "}{companyData.address.street} {" "}{companyData.address.city}{" - "} {companyData.address.pin}
                                 </p>
                             </div>
                         </div>
@@ -52,11 +52,11 @@ const OurLocation = ({ contactData, setToastMessage, setShowroomModalOpen }) => 
                                     <span className="bg-emerald-100 text-emerald-800 text-[8px] font-extrabold px-1.5 py-0.5 rounded-full uppercase tracking-wider animate-pulse">24/7 SUPPORT</span>
                                 </h4>
                                 <div className="flex justify-between gap-10">
-                                    <Link to={`https://wa.me/${companytData?.supportPhone[0]}`} target="_blank" className="text-xs text-slate-700 font-mono font-bold hover:underline hover:text-primary-hover">
-                                        +91  {companytData?.supportPhone[0]}
+                                    <Link to={`https://wa.me/${companyData?.supportPhone[0]}`} target="_blank" className="text-xs text-slate-700 font-mono font-bold hover:underline hover:text-primary-hover">
+                                        +91  {companyData?.supportPhone[0]}
                                     </Link>
-                                    <Link to={`https://wa.me/${companytData.supportPhone[1]}`} target="_blank" className="text-xs text-slate-700 font-mono font-bold hover:underline hover:text-primary-hover">
-                                        +91 {companytData?.supportPhone[1]}
+                                    <Link to={`https://wa.me/${companyData.supportPhone[1]}`} target="_blank" className="text-xs text-slate-700 font-mono font-bold hover:underline hover:text-primary-hover">
+                                        +91 {companyData?.supportPhone[1]}
                                     </Link>
                                 </div>
                             </div>
@@ -72,11 +72,11 @@ const OurLocation = ({ contactData, setToastMessage, setShowroomModalOpen }) => 
                                 </h4>
 
                                 <div className="flex justify-between gap-10">
-                                    <Link to={`tel:${companytData[0]}`} target="_blank" className="text-xs text-slate-700 font-mono font-bold hover:underline hover:text-primary-hover">
-                                        {companytData?.supportPhone[0]}
+                                    <Link to={`tel:${companyData[0]}`} target="_blank" className="text-xs text-slate-700 font-mono font-bold hover:underline hover:text-primary-hover">
+                                        {companyData?.supportPhone[0]}
                                     </Link>
-                                    <Link to={`tel:${companytData[1]}`} target="_blank" className="text-xs text-slate-700 font-mono font-bold hover:underline hover:text-primary-hover">
-                                        {companytData?.supportPhone[1]}
+                                    <Link to={`tel:${companyData[1]}`} target="_blank" className="text-xs text-slate-700 font-mono font-bold hover:underline hover:text-primary-hover">
+                                        {companyData?.supportPhone[1]}
                                     </Link>
                                 </div>
 
@@ -91,11 +91,11 @@ const OurLocation = ({ contactData, setToastMessage, setShowroomModalOpen }) => 
                                 <h4 className="text-xs font-bold text-slate-800 uppercase tracking-wider mb-1">
                                     System Support Mail
                                 </h4>
-                                <Link to={`mailto:${companytData?.supportEmail[0]}`} target="_blank" className="text-xs text-slate-700 font-mono font-bold hover:underline hover:text-primary-hover">
-                                    {companytData?.supportEmail[0]}
+                                <Link to={`mailto:${companyData?.supportEmail[0]}`} target="_blank" className="text-xs text-slate-700 font-mono font-bold hover:underline hover:text-primary-hover">
+                                    {companyData?.supportEmail[0]}
                                 </Link><br />
-                                <Link to={`mailto:${companytData?.supportEmail[1]}`} target="_blank" className="text-xs text-slate-700 font-mono font-bold hover:underline hover:text-primary-hover">
-                                    {companytData?.supportEmail[1]}
+                                <Link to={`mailto:${companyData?.supportEmail[1]}`} target="_blank" className="text-xs text-slate-700 font-mono font-bold hover:underline hover:text-primary-hover">
+                                    {companyData?.supportEmail[1]}
                                 </Link>
                             </div>
                         </div>

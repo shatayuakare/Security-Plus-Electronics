@@ -1,10 +1,10 @@
 import { useEffect } from "react";
-import { companytData } from "../utils/Constant";
+import { companyData } from "../utils/Constant";
 import { useLocation } from "react-router-dom";
 
 export const SEOManager = () => {
 
-    const url = companytData.url;
+    const url = companyData.url;
     const pathname = useLocation().pathname;
 
     useEffect(() => {
@@ -63,10 +63,10 @@ export const SEOManager = () => {
                         "foundingDate": "2005",
                         "address": {
                             "@type": "PostalAddress",
-                            "streetAddress": companytData.address.street,
-                            "addressLocality": companytData.address.city,
-                            "addressRegion": companytData.address.state,
-                            "postalCode": companytData.address.pin,
+                            "streetAddress": companyData.address.street,
+                            "addressLocality": companyData.address.city,
+                            "addressRegion": companyData.address.state,
+                            "postalCode": companyData.address.pin,
                             "addressCountry": "India"
                         }
                     }
@@ -98,7 +98,7 @@ export const SEOManager = () => {
                 break;
             case "/contact":
                 title = "Contact SPE support - WhatsApp, On-Call Hotline | CCTV Dealer Nagpur";
-                description = `Connect with Nagpur's premium security system dealers. Reach our desk via WhatsApp Support ${companytData.supportPhone[0]}, Direct Call ${companytData?.supportPhone[1]}, or visit our flagship experience center in ${companytData.address.street}, ${companytData.address.city}, ${companytData.address.state} - ${companytData.address.pin}.`;
+                description = `Connect with Nagpur's premium security system dealers. Reach our desk via WhatsApp Support ${companyData.supportPhone[0]}, Direct Call ${companyData?.supportPhone[1]}, or visit our flagship experience center in ${companyData.address.street}, ${companyData.address.city}, ${companyData.address.state} - ${companyData.address.pin}.`;
                 keywords = "CCTV dealer Nagpur, cctv dealer address, cctv support number, cctv camera technician Nagpur, cctv Camera";
                 schemaJson = {
                     "@context": "https://schema.org",

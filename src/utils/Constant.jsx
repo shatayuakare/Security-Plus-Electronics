@@ -4,7 +4,7 @@ export const PRODUCT_API = "https://woston.in/wp-json/wc/store/v1/products";
 
 export const BRAND_API = "https://woston.in/wp-json/wc/store/v1/products/brands";
 
-export const companytData = {
+export const companyData = {
     logo: logo,
     name: "Security Plus Electronics",
     subName: "CCTV Mall",
@@ -18,11 +18,15 @@ export const companytData = {
         state: "Maharashtra",
         pin: "440012"
     },
-    socialMedia: {
+    map: "https://maps.app.goo.gl/YPg3xhXwv9JqjSwt8",
+    social: {
         facebook: "https://www.facebook.com/securitypluselectronics",
         instagram: "https://www.instagram.com/securitypluselectronics",
-        twitter: "https://www.twitter.com/securitypluselectronics",
-        linkedin: "https://www.linkedin.com/company/securitypluselectronics"
+        x: "https://x.com/securityplusCCT",
+        linkedin: "https://www.linkedin.com/company/securitypluselectronics",
+        whatsapp: "https://wa.me/919373456746?text=Hello%20Security%20Plus%20Electronics%2C%20I%20would%20like%20to%20enquire%20about%20your%20products%20and%20solutions.%20Please%20assist%20me%20with%20the%20details.",
+        pinterest: "https://in.pinterest.com/SecurityPlusCCTV/",
+        youtube: "https://youtube.com/@securitypluselectronics",
     }
 }
 // Application Password - LLfM PNoU 1JP0 mTz1 Yu6U JrWx

@@ -1,7 +1,5 @@
 import { memo, useEffect, useState } from "react";
 import axios from "axios";
-
-
 const BrandCard = memo(({ brand }) => {
   return (
     <div className="flex items-center gap-3 bg-white border border-slate-200/80 px-2 py-2 rounded-xl shadow-sm hover:border-sky-400 hover:shadow-md hover:shadow-primary/5 transition-all duration-300 shrink-0 select-none group cursor-pointer">
@@ -90,7 +88,7 @@ const BrandCarousel = () => {
           </span>
 
           <h2 className="font-sans text-xs md:text-sm font-bold text-slate-800 uppercase tracking-wider">
-            Premium Brands We Integrate & Maintainx
+            Premium Brands We Integrate & Maintain
           </h2>
         </div>
       </div>

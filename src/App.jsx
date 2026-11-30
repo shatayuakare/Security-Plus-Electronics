@@ -17,7 +17,6 @@ const Blogs = lazy(() => import("./pages/Blogs.jsx"));
 const Gallery = lazy(() => import("./pages/Gallery.jsx"));
 const TermsAndConditions = lazy(() => import("./pages/TermAndCondition.jsx"));
 const Products = lazy(() => import("./pages/Products.jsx"));
-// const Hero2 = lazy(() => import("./pages/Hero2.jsx"));
 
 // Import modular section page
 import Header from "./components/Header";
@@ -29,12 +28,12 @@ const ShowroomExperience = lazy(() => import("./components/modal/ShowroomExperie
 const QuickBlogVIew = lazy(() => import("./components/modal/QuickBlogVIew.jsx"));
 const OurThought = lazy(() => import("./components/section/OurThought.jsx"));
 const FAQSection = lazy(() => import("./components/section/FAQSection.jsx"));
-// const OurBlogs = lazy(() => import("./components/section/OurBlogs.jsx"));
 const OurLocation = lazy(() => import("./components/section/OurLocation.jsx"));
 
 // JSON file to fetch data
 import GALLERY_ITEMS from "./json/gallary.json"
-import { PRODUCT_API } from "./utils/Constant.jsx";
+import { companyData, PRODUCT_API } from "./utils/Constant.jsx";
+
 const fadeInUp = {
   initial: { opacity: 0, y: 20 },
   whileInView: { opacity: 1, y: 0 },
@@ -582,6 +581,14 @@ function App() {
     return () => clearTimeout(timer);
   }, [toastMessage])
 
+
+  const ExternalRedirect = ({ url }) => {
+    useEffect(() => {
+      window.location.href = url;
+    }, [url]);
+
+    return null;
+  };
   return (
     <>
       <Header wishlist={wishlist} products={products} toggleWishlist={toggleWishlist} wishlistDropdownOpen={wishlistDropdownOpen} setWishlistDropdownOpen={setWishlistDropdownOpen} dropdownSubView={dropdownSubView} setDropdownSubView={setDropdownSubView} setToastMessage={setToastMessage} setSelectedProductForQuickView={setSelectedProductForQuickView} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} inquiryList={inquiryList} accountRef={accountRef} mobileHamburgerRef={mobileHamburgerRef} mobileMenuRef={mobileMenuRef} />
@@ -590,15 +597,47 @@ function App() {
       <main className={location.pathname === "/" ? "pt-0 bg-[#070913]" : "pt-20 bg-white"}>
 
         <Routes>
-          <Route path="/" element={<motion.div {...fadeIn} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.5 }}>
-            {/* <Hero2 heroSlideIndex={heroSlideIndex} setShowroomExperience={setShowroomExperience} setHeroSlideIndex={setHeroSlideIndex} setShowroomModalOpen={setShowroomModalOpen} /> */}
+          {/* Social Route */}
 
+          <Route
+            path="/linkedin"
+            element={<ExternalRedirect url={companyData.social.linkedin} />}
+          />
+          <Route
+            path="/instagram"
+            element={<ExternalRedirect url={companyData.social.instagram} />}
+          />
+          <Route
+            path="/facebook"
+            element={<ExternalRedirect url={companyData.social.facebook} />}
+          />
+          <Route
+            path="/x"
+            element={<ExternalRedirect url={companyData.social.x} />}
+          />
+          <Route
+            path="/youtube"
+            element={<ExternalRedirect url={companyData.social.youtube} />}
+          />
+          <Route
+            path="/whatsapp"
+            element={<ExternalRedirect url={companyData.social.whatsapp} />}
+          />
+          <Route
+            path="/pinterest"
+            element={<ExternalRedirect url={companyData.social.pinterest} />}
+          />
+          <Route
+            path="/map"
+            element={<ExternalRedirect url={companyData.map} />}
+          />
+
+          <Route path="/" element={<motion.div {...fadeIn} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.5 }}>
             <Hero heroSlideIndex={heroSlideIndex} setShowroomExperience={setShowroomExperience} setHeroSlideIndex={setHeroSlideIndex} setShowroomModalOpen={setShowroomModalOpen} />
 
             <Suspense fallback={<div className="min-h-50" />}>
               <BrandCarousel />
             </Suspense>
-
             <Suspense fallback={<div className="min-h-[80vh]" />}>
               <ProductCategories loadedImages={loadedImages} setLoadedImages={setLoadedImages} />
             </Suspense>
@@ -626,6 +665,8 @@ function App() {
           <Route path="/*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
+
+
       <Suspense fallback={<div className="min-h-screen" />}>
         <AnimatePresence>
           {selectedProductForQuickView &&
@@ -664,8 +705,6 @@ function App() {
           }
         </AnimatePresence >
       </Suspense>
-
-
       <Suspense fallback={<div className="min-h-75" />}>
         <Footer />
       </Suspense>
