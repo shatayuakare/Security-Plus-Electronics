@@ -4,19 +4,27 @@ import axios from "axios";
 import { X, Sparkles } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 import { Navigate, Route, Routes, useLocation } from "react-router-dom"
-import { SEOManager } from "./components/SEOManager";
+// import { SEOManager } from "./components/SEOManager";
 
 const BrandCarousel = lazy(() => import("./components/BrandCarousel"))
 const ProductCategories = lazy(() => import("./components/section/ProductCategories"))
 
 // Import pages
-const AboutUs = lazy(() => import("./pages/AboutUs.jsx"));
-const ContactUs = lazy(() => import("./pages/ContactUs.jsx"));
-const Careers = lazy(() => import("./pages/Careers.jsx"));
-const Blogs = lazy(() => import("./pages/Blogs.jsx"));
-const Gallery = lazy(() => import("./pages/Gallery.jsx"));
-const TermsAndConditions = lazy(() => import("./pages/TermAndCondition.jsx"));
-const Products = lazy(() => import("./pages/Products.jsx"));
+// const AboutUs = lazy(() => import("./pages/AboutUs.jsx"));
+// const ContactUs = lazy(() => import("./pages/ContactUs.jsx"));
+// const Careers = lazy(() => import("./pages/Careers.jsx"));
+// const Blogs = lazy(() => import("./pages/Blogs.jsx"));
+// const Gallery = lazy(() => import("./pages/Gallery.jsx"));
+// const TermsAndConditions = lazy(() => import("./pages/TermAndCondition.jsx"));
+// const Products = lazy(() => import("./pages/Products.jsx"));
+
+import AboutUs from "./pages/AboutUs.jsx";
+import ContactUs from "./pages/ContactUs.jsx";
+import Careers from "./pages/Careers.jsx";
+import Blogs from "./pages/Blogs.jsx";
+import Gallery from "./pages/Gallery.jsx";
+import TermsAndConditions from "./pages/TermAndCondition.jsx";
+import Products from "./pages/Products.jsx";
 
 // Import modular section page
 import Header from "./components/Header";
@@ -78,6 +86,7 @@ function App() {
     // localStorage.setItem("spe_customer_wishlist")
     setWishlist(newWishlist);
   };
+
   useEffect(() => {
     localStorage.setItem("spe_customer_wishlist", JSON.stringify(wishlist));
   }, [wishlist]);
@@ -593,12 +602,41 @@ function App() {
     <>
       <Header wishlist={wishlist} products={products} toggleWishlist={toggleWishlist} wishlistDropdownOpen={wishlistDropdownOpen} setWishlistDropdownOpen={setWishlistDropdownOpen} dropdownSubView={dropdownSubView} setDropdownSubView={setDropdownSubView} setToastMessage={setToastMessage} setSelectedProductForQuickView={setSelectedProductForQuickView} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} inquiryList={inquiryList} accountRef={accountRef} mobileHamburgerRef={mobileHamburgerRef} mobileMenuRef={mobileMenuRef} />
 
-      <SEOManager />
       <main className={location.pathname === "/" ? "pt-0 bg-[#070913]" : "pt-20 bg-white"}>
 
         <Routes>
-          {/* Social Route */}
+          <Route path="/" element={<motion.div {...fadeIn} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.5 }}>
+            <Hero heroSlideIndex={heroSlideIndex} setShowroomExperience={setShowroomExperience} setHeroSlideIndex={setHeroSlideIndex} setShowroomModalOpen={setShowroomModalOpen} />
 
+            <Suspense fallback={<div className="min-h-50" />}>
+              <BrandCarousel />
+            </Suspense>
+            <Suspense fallback={<div className="min-h-[80vh]" />}>
+              <ProductCategories loadedImages={loadedImages} setLoadedImages={setLoadedImages} />
+            </Suspense>
+            <Suspense fallback={<div className="min-h-[50vh]" />}>
+              <ReelSection />
+            </Suspense>
+            <Suspense fallback={<div className="min-h-[50vh]" />}>
+              <OurThought />
+            </Suspense>
+            <Suspense fallback={<div className="min-h-[50vh]" />}>
+              <OurLocation contactData={contactData} setShowroomModalOpen={setShowroomModalOpen} setToastMessage={setToastMessage} />
+            </Suspense>
+            <Suspense fallback={<div className="min-h-[50vh]" />}>
+              <FAQSection />
+            </Suspense>
+          </motion.div>} />
+
+          <Route path="/products" element={<Products products={products} toggleWishlist={toggleWishlist} setInquiryList={setInquiryList} setCurrentPage={setCurrentPage} wishlist={wishlist} currentPage={currentPage} setSelectedProductForQuickView={setSelectedProductForQuickView} />} />
+          <Route path="/blogs" element={<Blogs setToastMessage={setToastMessage} setSelectedBlog={setSelectedBlog} />} />
+          <Route path="/about" element={<AboutUs />} />
+          <Route path="/contact" element={<ContactUs setContactData={setContactData} setToastMessage={setToastMessage} />} />
+          <Route path="/gallery" element={<Gallery galleryItems={GALLERY_ITEMS} />} />
+          <Route path="/career" element={<Careers careerApplications={careerApplications} setCareerApplications={setCareerApplications} setToastMessage={setToastMessage} />} />
+          <Route path="/termandcondition" Component={TermsAndConditions} />
+
+          {/* Social Route */}
           <Route
             path="/linkedin"
             element={<ExternalRedirect url={companyData.social.linkedin} />}
@@ -632,40 +670,10 @@ function App() {
             element={<ExternalRedirect url={companyData.map} />}
           />
 
-          <Route path="/" element={<motion.div {...fadeIn} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.5 }}>
-            <Hero heroSlideIndex={heroSlideIndex} setShowroomExperience={setShowroomExperience} setHeroSlideIndex={setHeroSlideIndex} setShowroomModalOpen={setShowroomModalOpen} />
 
-            <Suspense fallback={<div className="min-h-50" />}>
-              <BrandCarousel />
-            </Suspense>
-            <Suspense fallback={<div className="min-h-[80vh]" />}>
-              <ProductCategories loadedImages={loadedImages} setLoadedImages={setLoadedImages} />
-            </Suspense>
-            <Suspense fallback={<div className="min-h-[50vh]" />}>
-              <ReelSection />
-            </Suspense>
-            <Suspense fallback={<div className="min-h-[50vh]" />}>
-              <OurThought />
-            </Suspense>
-            <Suspense fallback={<div className="min-h-[50vh]" />}>
-              <OurLocation contactData={contactData} setShowroomModalOpen={setShowroomModalOpen} setToastMessage={setToastMessage} />
-            </Suspense>
-            <Suspense fallback={<div className="min-h-[50vh]" />}>
-              <FAQSection />
-            </Suspense>
-          </motion.div>} />
-
-          <Route path="/products" element={<Products products={products} toggleWishlist={toggleWishlist} setInquiryList={setInquiryList} setCurrentPage={setCurrentPage} wishlist={wishlist} currentPage={currentPage} setSelectedProductForQuickView={setSelectedProductForQuickView} />} />
-          <Route path="/blogs" element={<Blogs setToastMessage={setToastMessage} setSelectedBlog={setSelectedBlog} />} />
-          <Route path="/about" element={<AboutUs />} />
-          <Route path="/contact" element={<ContactUs setContactData={setContactData} setToastMessage={setToastMessage} />} />
-          <Route path="/gallery" element={<Gallery galleryItems={GALLERY_ITEMS} />} />
-          <Route path="/career" element={<Careers careerApplications={careerApplications} setCareerApplications={setCareerApplications} setToastMessage={setToastMessage} />} />
-          <Route path="/termandcondition" Component={TermsAndConditions} />
           <Route path="/*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
-
 
       <Suspense fallback={<div className="min-h-screen" />}>
         <AnimatePresence>
