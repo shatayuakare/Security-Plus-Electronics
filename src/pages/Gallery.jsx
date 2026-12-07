@@ -1,7 +1,7 @@
-import React, { useState } from "react";
+import { lazy, useState } from "react";
 import { motion } from "motion/react";
 import { Terminal, ShieldCheck, Video } from "lucide-react";
-import PageHeading from "../components/PageHeading";
+const PageHeading = lazy(() => import("../components/PageHeading"));
 
 export default function Gallery({ galleryItems }) {
   const [galleryFilter, setGalleryFilter] = useState("all");

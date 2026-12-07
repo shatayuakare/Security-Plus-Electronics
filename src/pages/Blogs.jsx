@@ -1,19 +1,18 @@
-import { useEffect, useMemo, useState } from "react";
+import { lazy, useEffect, useMemo, useState } from "react";
 import { motion } from "motion/react";
 import {
   ChevronRight,
   Search,
   CalendarDays,
   Clock3,
-  BookOpen,
   RefreshCw,
   UserRound,
   SlidersHorizontal,
   X,
 } from "lucide-react";
 import axios from "axios";
-import PageHeading from "../components/PageHeading";
-import logo from "../assets/images/logo.avif";
+const PageHeading = lazy(() => import("../components/PageHeading"));
+const logo = lazy(() => import("../assets/images/logo.avif"));
 
 
 const WORDPRESS_API =

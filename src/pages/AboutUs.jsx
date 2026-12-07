@@ -1,8 +1,8 @@
-import { useState } from "react";
+import { lazy, useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { CheckCircle2, HelpCircle, ChevronDown } from "lucide-react";
-import BrandCarousel from "../components/BrandCarousel";
-import SectionHeading from "../components/SectionHeading";
+const BrandCarousel = lazy(() => import("../components/BrandCarousel"));
+const SectionHeading = lazy(() => import("../components/SectionHeading"));
 
 const fadeInUp = {
   initial: { opacity: 0, y: 30 },

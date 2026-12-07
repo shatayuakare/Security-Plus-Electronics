@@ -1,9 +1,9 @@
-import { useState } from "react";
+import { lazy, useState } from "react";
 import { motion } from "motion/react";
 import { MessageSquare, ExternalLink, Phone, MapPin, Mail, Clock, CheckCircle2 } from "lucide-react";
 import { Link } from "react-router-dom";
 import axios from "axios";
-import PageHeading from "../components/PageHeading";
+const PageHeading = lazy(() => import("../components/PageHeading"));
 
 
 export default function ContactUs({ setToastMessage, setContactData }) {

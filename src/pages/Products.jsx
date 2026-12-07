@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { lazy, useEffect, useMemo, useState } from "react";
 import axios from "axios";
 import { Link } from "react-router-dom";
 import { PRODUCT_API, BRAND_API } from "../utils/Constant"
@@ -17,10 +17,10 @@ import {
   X,
   LoaderCircle,
 } from "lucide-react";
-import BrandCarousel from "../components/BrandCarousel";
+const BrandCarousel = lazy(() => import("../components/BrandCarousel"));
 // import BRANDS from "../json/brands.json";
 import parse from "html-react-parser";
-import PageHeading from "../components/PageHeading";
+const PageHeading = lazy(() => import("../components/PageHeading"));
 
 
 const staggerContainer = {

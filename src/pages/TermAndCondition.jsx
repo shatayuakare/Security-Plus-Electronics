@@ -1,6 +1,5 @@
 import {
     ShieldCheck,
-    FileText,
     ShoppingBag,
     CreditCard,
     Truck,
@@ -13,7 +12,8 @@ import {
     Building2,
     ChevronRight,
 } from "lucide-react";
-import PageHeading from "../components/PageHeading";
+import { lazy } from "react";
+const PageHeading = lazy(() => import("../components/PageHeading"));
 
 const sections = [
     {

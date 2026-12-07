@@ -1,7 +1,7 @@
-import { useState } from "react";
+import { lazy, useState } from "react";
 import { motion } from "motion/react";
 import { Sparkles, Briefcase, Terminal, CheckCircle2 } from "lucide-react";
-import PageHeading from "../components/PageHeading";
+const PageHeading = lazy(() => import("../components/PageHeading"));
 
 export default function Careers({ setCareerApplications, setToastMessage }) {
   const [contactTicket, setContactTicket] = useState(null);
