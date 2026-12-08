@@ -1,18 +1,16 @@
 import { memo, useEffect, useState } from "react";
 import axios from "axios";
+import OptimizedImage from "./OptimizedImage";
 const BrandCard = memo(({ brand }) => {
   return (
     <div className="flex items-center gap-3 bg-white border border-slate-200/80 px-2 py-2 rounded-xl shadow-sm hover:border-sky-400 hover:shadow-md hover:shadow-primary/5 transition-all duration-300 shrink-0 select-none group cursor-pointer">
       <div className="h-10 w-10 shadow rounded-lg overflow-hidden group-hover:bg-sky-50 transition-all duration-300">
-        <img
-          className="h-full w-full rounded-lg p-1 object-contain"
+        <OptimizedImage
           src={`${brand?.image?.thumbnail}`}
-          alt={`${brand?.image?.alt} logo`}
-          width="40"
-          height="40"
-          loading="lazy"
-          decoding="async"
-          fetchPriority="high"
+          alt={`${brand?.image?.alt}`}
+          width={40}
+          height={40}
+          className="h-full w-full rounded-lg p-1 object-contain"
         />
       </div>
 
