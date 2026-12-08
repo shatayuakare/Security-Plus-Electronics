@@ -359,6 +359,7 @@ const Blogs = ({
                     />
 
                     <select
+                      id='sortOption'
                       value={sortOption}
                       onChange={(e) =>
                         setSortOption(e.target.value)

@@ -35,7 +35,7 @@ const ProductCategories = ({ loadedImages, setLoadedImages }) => {
   return (<section className="py-24 px-8 relative z-20 border-b border-slate-100 bg-white">
     <div className="max-w-7xl mx-auto">
 
-      <SectionHeading tagline={"HARDWARE CATALOG"} title={"Product Categories"} description={"Explore Central India's most comprehensive inventory of security hardware. From F1.0 starlight optics to Layer 2 isolated backbones, we secure high-risk infrastructure."} />
+      <SectionHeading tagline={"Hardware Catalog"} title={"Product Categories"} description={"Explore Central India's most comprehensive inventory of security hardware. From F1.0 starlight optics to Layer 2 isolated backbones, we secure high-risk infrastructure."} />
 
       <motion.div variants={staggerContainer} initial="initial" whileInView="whileInView" viewport={{ once: true, margin: "-100px" }} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {PRODUCT_CATEGORIES.map((category) => (

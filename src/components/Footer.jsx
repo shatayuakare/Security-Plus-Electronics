@@ -24,7 +24,7 @@ const Footer = () => {
 
                                                 <span className="h-px w-14.5 bg-sky-500"></span>
 
-                                                <span className="text-[10px] font-bold text-sky-400 uppercase tracking-[0.2em] font-sans">
+                                                <span className="text-[10px] font-bold text-sky-300 uppercase tracking-[0.2em] font-sans">
                                                     CCTV Mall
                                                 </span>
                                                 <span className="h-px w-14.5 bg-sky-500"></span>
@@ -38,7 +38,7 @@ const Footer = () => {
 
 
                             {/* Description */}
-                            <p className="text-sm text-slate-400 leading-6 font-sans max-w-lg">
+                            <p className="text-sm text-slate-300 leading-6 font-sans max-w-lg">
                                 Central India's premier destination for enterprise-grade
                                 security systems, advanced surveillance optics, and
                                 technology infrastructure.
@@ -49,11 +49,10 @@ const Footer = () => {
                             <div className="flex items-center gap-2 mt-6">
 
                                 <div className="w-10 h-10 rounded-lg bg-sky-500/10 border border-sky-500/20 flex items-center justify-center">
-                                    <MapPin className="rounded-full text-sky-400" />
-                                    {/* <span className="w-1.5 h-1.5 rounded-full bg-sky-400"></span> */}
+                                    <MapPin className="rounded-full text-sky-300" />
                                 </div>
 
-                                <span className="text-[9px] font-semibold text-slate-400 tracking-widest font-sans">
+                                <span className="text-[9px] font-semibold text-slate-300 tracking-widest font-sans">
                                     Beside of Anand Bekari, Opposite of Naresh Hardware, Sitabuldi Main Road, Nagpur, MAHARASHTRA, INDIA
                                 </span>
 
@@ -72,7 +71,7 @@ const Footer = () => {
                         {/* Solutions */}
                         <div>
 
-                            <h3 className="text-[10px] font-bold text-sky-400 uppercase tracking-widest font-sans mb-5">
+                            <h3 className="text-[10px] font-bold text-sky-300 uppercase tracking-widest font-sans mb-5">
                                 Solutions
                             </h3>
 
@@ -84,7 +83,7 @@ const Footer = () => {
                                         behavior: "smooth"
                                     });
                                 }}
-                                    className="group flex items-center gap-2 text-xs text-slate-400 hover:text-white transition-colors font-sans"
+                                    className="group flex items-center gap-2 text-xs text-slate-300 hover:text-white transition-colors font-sans"
                                 >
                                     <span className="w-0 group-hover:w-2 h-px bg-sky-400 transition-all duration-200"></span>
                                     Surveillance Systems
@@ -95,7 +94,7 @@ const Footer = () => {
                                         behavior: "smooth"
                                     });
                                 }}
-                                    className="group flex items-center gap-2 text-xs text-slate-400 hover:text-white transition-colors font-sans"
+                                    className="group flex items-center gap-2 text-xs text-slate-300 hover:text-white transition-colors font-sans"
                                 >
                                     <span className="w-0 group-hover:w-2 h-px bg-sky-400 transition-all duration-200"></span>
                                     Home/ Office Automation
@@ -106,7 +105,7 @@ const Footer = () => {
                                         behavior: "smooth"
                                     });
                                 }}
-                                    className="group flex items-center gap-2 text-xs text-slate-400 hover:text-white transition-colors font-sans"
+                                    className="group flex items-center gap-2 text-xs text-slate-300 hover:text-white transition-colors font-sans"
                                 >
                                     <span className="w-0 group-hover:w-2 h-px bg-sky-400 transition-all duration-200"></span>
                                     Access Control Systems
@@ -117,7 +116,7 @@ const Footer = () => {
                                         behavior: "smooth"
                                     });
                                 }}
-                                    className="group flex items-center gap-2 text-xs text-slate-400 hover:text-white transition-colors font-sans"
+                                    className="group flex items-center gap-2 text-xs text-slate-300 hover:text-white transition-colors font-sans"
                                 >
                                     <span className="w-0 group-hover:w-2 h-px bg-sky-400 transition-all duration-200"></span>
                                     Biometric Locking
@@ -129,7 +128,7 @@ const Footer = () => {
                         {/* Company */}
                         <div>
 
-                            <h3 className="text-[10px] font-bold text-sky-400 uppercase tracking-widest font-sans mb-5">
+                            <h3 className="text-[10px] font-bold text-sky-300 uppercase tracking-widest font-sans mb-5">
                                 Company
                             </h3>
 
@@ -143,7 +142,7 @@ const Footer = () => {
                                             behavior: "smooth"
                                         });
                                     }}
-                                    className="group flex items-center gap-2 text-xs text-slate-400 hover:text-white transition-colors cursor-pointer font-sans"
+                                    className="group flex items-center gap-2 text-xs text-slate-300 hover:text-white transition-colors cursor-pointer font-sans"
                                 >
                                     <span className="w-0 group-hover:w-2 h-px bg-sky-400 transition-all duration-200"></span>
                                     About Us
@@ -157,7 +156,7 @@ const Footer = () => {
                                             behavior: "smooth"
                                         });
                                     }}
-                                    className="group flex items-center gap-2 text-xs text-slate-400 hover:text-white transition-colors cursor-pointer font-sans"
+                                    className="group flex items-center gap-2 text-xs text-slate-300 hover:text-white transition-colors cursor-pointer font-sans"
                                 >
                                     <span className="w-0 group-hover:w-2 h-px bg-sky-400 transition-all duration-200"></span>
                                     Gallery
@@ -171,7 +170,7 @@ const Footer = () => {
                                             behavior: "smooth"
                                         });
                                     }}
-                                    className="group flex items-center gap-2 text-xs text-slate-400 hover:text-white transition-colors cursor-pointer font-sans"
+                                    className="group flex items-center gap-2 text-xs text-slate-300 hover:text-white transition-colors cursor-pointer font-sans"
                                 >
                                     <span className="w-0 group-hover:w-2 h-px bg-sky-400 transition-all duration-200"></span>
                                     Careers
@@ -185,7 +184,7 @@ const Footer = () => {
                                             behavior: "smooth"
                                         });
                                     }}
-                                    className="group flex items-center gap-2 text-xs text-slate-400 hover:text-white transition-colors cursor-pointer font-sans"
+                                    className="group flex items-center gap-2 text-xs text-slate-300 hover:text-white transition-colors cursor-pointer font-sans"
                                 >
                                     <span className="w-0 group-hover:w-2 h-px bg-sky-400 transition-all duration-200"></span>
                                     Safety Blog
@@ -199,7 +198,7 @@ const Footer = () => {
                         {/* Legal */}
                         <div>
 
-                            <h3 className="text-[10px] font-bold text-sky-400 uppercase tracking-widest font-sans mb-5">
+                            <h3 className="text-[10px] font-bold text-sky-300 uppercase tracking-widest font-sans mb-5">
                                 Legal
                             </h3>
 
@@ -210,7 +209,7 @@ const Footer = () => {
                                     onClick={() => {
                                         window.scrollTo(0, 0);
                                     }}
-                                    className="group flex items-center gap-2 text-xs text-slate-400 hover:text-white transition-colors font-sans"
+                                    className="group flex items-center gap-2 text-xs text-slate-300 hover:text-white transition-colors font-sans"
                                 >
                                     <span className="w-0 group-hover:w-2 h-px bg-sky-400 transition-all duration-200"></span>
                                     Terms of Service
@@ -218,7 +217,7 @@ const Footer = () => {
 
                                 <a
                                     href="#"
-                                    className="group flex items-center gap-2 text-xs text-slate-400 hover:text-white transition-colors font-sans"
+                                    className="group flex items-center gap-2 text-xs text-slate-300 hover:text-white transition-colors font-sans"
                                 >
                                     <span className="w-0 group-hover:w-2 h-px bg-sky-400 transition-all duration-200"></span>
                                     SLA Agreements
@@ -246,7 +245,7 @@ const Footer = () => {
 
                     {/* Copyright */}
                     <p
-                        className="text-center md:text-left text-[9px] text-slate-500 hover:text-slate-300 transition-colors select-none font-sans"
+                        className="text-center md:text-left text-[9px] text-slate-300 hover:text-slate-500 transition-colors select-none font-sans"
                     >
                         © 2026{" "} Security Plus Electronics | CCTV Mall. ALL RIGHTS RESERVED.
                     </p>
@@ -265,15 +264,15 @@ const Footer = () => {
 
                             </span>
 
-                            <span className="text-[9px] font-bold text-slate-500 uppercase tracking-widest font-sans">
+                            <span className="text-[9px] font-bold text-slate-300 uppercase tracking-widest font-sans">
                                 System Online
                             </span>
 
                         </div>
 
-                        <span className="text-slate-700">|</span>
+                        <span className="text-slate-400">|</span>
 
-                        <span className="text-[9px] font-bold text-slate-500 uppercase tracking-widest font-sans">
+                        <span className="text-[9px] font-bold text-slate-300 uppercase tracking-widest font-sans">
                             Powered by System Integrity
                         </span>
 

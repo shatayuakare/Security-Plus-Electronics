@@ -225,8 +225,9 @@ const ShowroomExperience = ({ setShowroomModalOpen, setShowroomExperience, showr
                                 </div>
                             </div>
                             <div className="space-y-2">
-                                <label className={formStyle.label}>Primary Protection Field</label>
-                                <select
+                                <label htmlFor='sector' className={formStyle.label}>Primary Protection Field</label>
+                                <select required
+                                    id='sector'
                                     value={bookingForm.sector}
                                     onChange={(e) =>
                                         setBookingForm(prev => ({

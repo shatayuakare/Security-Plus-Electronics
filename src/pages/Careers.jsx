@@ -64,7 +64,7 @@ export default function Careers({ setCareerApplications, setToastMessage }) {
                       <span className="bg-emerald-100 text-emerald-800 text-[9px] font-bold px-2 py-0.5 border border-emerald-200 rounded font-mono uppercase tracking-wider">
                         Open to: Students &amp; Freshers
                       </span>
-                      <h4 className="font-sans font-extrabold text-base text-slate-900 uppercase">
+                      <h4 id='cctvInstallationBasics' className="font-sans font-extrabold text-base text-slate-900 uppercase">
                         CCTV Installation Basics
                       </h4>
                       <p className="text-slate-500 text-xs leading-relaxed">
@@ -214,7 +214,7 @@ export default function Careers({ setCareerApplications, setToastMessage }) {
 
                   <div className="space-y-1">
                     <label className="text-[9px] font-bold text-slate-400 uppercase tracking-widest">Selection Option</label>
-                    <select required name="candidateOption" className="w-full bg-slate-50 border border-slate-200 px-3.5 py-2.5 text-xs text-slate-800 focus:outline-none focus:border-primary focus:bg-white rounded-xl transition-all font-sans font-semibold">
+                    <select required name="candidateOption" id='candidateOption' className="w-full bg-slate-50 border border-slate-200 px-3.5 py-2.5 text-xs text-slate-800 focus:outline-none focus:border-primary focus:bg-white rounded-xl transition-all font-sans font-semibold">
                       <option value="job_sales">Job: Sales &amp; Marketing Specialist</option>
                       <option value="job_cctv">Job: Senior CCTV Engineer</option>
                       <option value="job_network">Job: Network Systems Specialist</option>

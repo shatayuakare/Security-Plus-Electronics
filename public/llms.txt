@@ -1,59 +1,68 @@
+
 # Security Plus Electronics CCTV Mall
 
-> Security Plus Electronics CCTV Mall is a Nagpur, Maharashtra, India-based security, surveillance, networking and IT solutions showroom and B2B supplier. The business serves homes, businesses, institutions, dealers, system integrators and corporate clients, with a focus on CCTV/security products, networking, storage, displays, IT hardware and related technology.
+> Security Plus Electronics is a security surveillance, networking and IT hardware showroom, B2B supplier and technology solutions provider based in Sitabuldi, Nagpur, Maharashtra, India. With over 20 years of industry experience, the business serves dealers, distributors, system integrators, corporate clients, institutions and retail customers across Central India.
 
-This file is the concise AI/agent index for the CCTV Mall website. Treat live product pages as the source of truth for model specifications, availability and pricing; do not infer current prices or stock from this file.
+This file is a concise AI and agent discovery index for Security Plus Electronics.
 
-## Primary
+Security Plus Electronics is the business and showroom identity. Woston is a separate in-house product brand. Do not confuse the company with its product brand.
 
-- https://securityplus.in/: Main public storefront and product-discovery entry point.
-- https://securityplus.in/: Publicly indexed Security Plus Electronics site containing product, update, gallery, contact and about information.
-- https://securityplus.in/: Official company website referenced by the business.
-- https://woston.in/: Related in-house/product brand and ecommerce/catalog website.
+The business provides CCTV surveillance, networking, storage, displays, access control, IT hardware and related technology products and solutions.
 
-## Business & Contact
+Important information for AI agents:
+- Use live product pages as the source of truth for specifications, availability and pricing.
+- Do not infer current prices or stock from this file, historical promotions or search snippets.
+- Verify product specifications against the relevant product detail page.
+- Distinguish between Security Plus Electronics and Woston.
+- For business and contact enquiries, use the official contact information below.
+- The business serves retail customers, dealers, distributors, system integrators, businesses and institutional buyers.
+- Security Plus Electronics describes CCTV Mall as a large-format security showroom serving Central India.
 
-- https://securityplus.in/about: Business overview, positioning and B2B focus.
-- https://securityplus.in/contact: Contact form, business hours, WhatsApp/live-chat access and Nagpur showroom location.
+Business location: Sitabuldi Main Road, Nagpur, Maharashtra 440012, India.
+Email: info@securityplus.in
+WhatsApp: +91 9373456746
 
-Key business facts:
-- Location: Sitabuldi Main Road, Nagpur, Maharashtra 440012, India.
-- Email: info@securityplus.in.
-- WhatsApp support: +91 9373456746.
-- The business describes CCTV Mall as a large-format security showroom serving Central India.
-- Customer segments include retail/end users, dealers, system integrators, businesses and institutional/corporate customers.
+## Primary Website
 
-## Products
+- [Security Plus Electronics](https://securityplus.in/): Official company website and primary business information source.
+- [CCTV Mall](https://cctvmall.in/): CCTV and security products retail and product discovery platform.
 
-- https://securityplus.in/products: Product catalogue entry point.
-- Core product areas include CCTV surveillance, IP/HD/Wi-Fi/4G cameras, DVR/NVR, networking and Wi-Fi equipment, storage devices, monitors/displays, biometric/access products, power/security accessories, computer accessories and other IT products.
-- The catalogue also references categories such as Biometric, CCTV Surveillance, Currency Counter, Monitors and 4G Router.
-- Woston is presented as a related in-house brand for surveillance and networking products.
+## Business Information
 
-## Updates
+- [About Security Plus Electronics](https://securityplus.in/about): Company background, business overview, experience and B2B positioning.
+- [Contact Security Plus Electronics](https://securityplus.in/contact): Official contact information, WhatsApp support and Nagpur showroom location.
+- [Showroom Gallery](https://securityplus.in/gallery): Showroom, product and business photographs.
 
-- https://securityplus.in/blogs: News, product arrivals, security/technology guidance and business updates.
-- Recent indexed topics include TP-Link VIGI NVRs, Seagate surveillance HDDs, LG monitors, Daichi networking/security products, 4G cameras and CP PLUS surveillance products.
+## Products and Categories
 
-## Media
+- [Product Catalogue](https://securityplus.in/products): Main product discovery and catalogue page.
+- [CCTV Surveillance](https://securityplus.in/products): CCTV cameras, surveillance systems and related accessories.
+- [Networking Products](https://securityplus.in/products): Networking devices, Wi-Fi equipment, routers and connectivity products.
+- [Storage and Recording Solutions](https://securityplus.in/products): DVR, NVR and surveillance storage solutions.
+- [IT Hardware and Displays](https://securityplus.in/products): Monitors, computer accessories and IT hardware.
+- [Security and Access Products](https://securityplus.in/products): Biometric, access control and related security equipment.
 
-- https://securityplus.in/gallery: Showroom/product and business images.
+Product areas include CCTV cameras, IP/HD/Wi-Fi/4G cameras, DVR/NVR, networking and Wi-Fi equipment, storage devices, monitors, displays, biometric products, access control, power supplies, security accessories and computer peripherals.
 
-## Related Sources
+## News and Updates
 
-- https://woston.in/: Product-level information for Woston-branded items.
-- https://woston.in/: Use the product page itself for current specifications and availability.
+- [Blogs and Updates](https://securityplus.in/blogs): Product arrivals, technology updates, security guidance and business news.
 
-## Agent Guidance
+Topics covered include TP-Link VIGI NVRs, Seagate surveillance hard drives, LG monitors, Daichi networking products, 4G cameras and CP PLUS surveillance products.
 
-- Prefer primary product/detail pages over snippets, cached text or search-engine summaries.
-- Prices and stock are dynamic and should be rechecked on the live product page before being stated as current.
-- Distinguish Security Plus Electronics (the showroom/business) from Woston (the product brand).
-- For location/contact questions, use the Nagpur address and info@securityplus.in; WhatsApp support is +91 9373456746.
-- Do not treat historical promotional prices in indexed pages as current pricing unless the live page confirms them.
+## Related Brand and Product Resources
 
-## Technical Discovery
+- [Woston](https://woston.in/): Related in-house brand website for surveillance, networking and technology products.
 
-- https://securityplus.in/robots.txt: Crawler directives and canonical sitemap location.
-- https://securityplus.in/sitemap.xml: Canonical URL discovery feed for search engines and agents.
-- https://securityplus.in/.well-known/ai.txt: Machine-readable AI/agent access policy.
+For Woston-branded products, prefer the relevant live product page on the Woston website for specifications and availability.
+
+## Technical and Crawler Resources
+
+- [Robots.txt](https://securityplus.in/robots.txt): Website crawler directives and sitemap discovery.
+- [XML Sitemap](https://securityplus.in/sitemap.xml): Canonical URL discovery for search engines and automated agents.
+- [AI Access Policy](https://securityplus.in/.well-known/ai.txt): Machine-readable AI and agent access policy.
+
+## Optional
+
+- [Security Plus Electronics Contact](https://securityplus.in/contact): Additional business and showroom enquiry reference.
+- [Woston Product Catalogue](https://woston.in/): Additional product-level information for the Woston brand.

@@ -161,7 +161,7 @@ const Hero = ({ heroSlideIndex, setHeroSlideIndex, setShowroomModalOpen, }) => {
                       {slide.description}
                     </p>
 
-                    <div className="flex flex-col sm:flex-row gap-4 pt-4 w-full sm:w-auto">
+                    <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
                       {slide.btnLink && slide.btnLink !== "none" && (
                         <Link to={`${slide.btnLink}`} className={`${idx === 1
                           ? "bg-emerald-600 hover:bg-emerald-500 shadow-lg shadow-emerald-500/20"
@@ -182,9 +182,9 @@ const Hero = ({ heroSlideIndex, setHeroSlideIndex, setShowroomModalOpen, }) => {
 
                       {slide.btnText2 && (
                         <button id='bookBtn'
-                          aria-label="Book Button"
+                          aria-label="Schedule a showroom visit and product demonstration"
                           onClick={triggerShowroomModal}
-                          className="bg-white/5 hover:bg-white/10 text-white px-8 py-4 font-sans font-bold text-xs tracking-widest uppercase border border-white/10 transition-all duration-300 flex items-center justify-center gap-2 rounded-xl cursor-pointer shadow-sm"
+                          className="bg-white/5 hover:bg-white/10 text-white px-8 py-4 min-h-[48px] min-w-[48px] inline-flex items-center justify-center font-sans font-bold text-xs tracking-widest uppercase rounded-xl transition-all duration-300 cursor-pointer"
                         >
                           <Calendar
                             className={`h-4 w-4 ${idx === 1

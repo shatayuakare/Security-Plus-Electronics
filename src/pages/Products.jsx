@@ -1,4 +1,4 @@
-import { lazy, useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import axios from "axios";
 import { Link } from "react-router-dom";
 import { PRODUCT_API, BRAND_API } from "../utils/Constant"
@@ -17,10 +17,10 @@ import {
   X,
   LoaderCircle,
 } from "lucide-react";
-const BrandCarousel = lazy(() => import("../components/BrandCarousel"));
+import BrandCarousel from "../components/BrandCarousel";
 // import BRANDS from "../json/brands.json";
 import parse from "html-react-parser";
-const PageHeading = lazy(() => import("../components/PageHeading"));
+import PageHeading from "../components/PageHeading";
 
 
 const staggerContainer = {
@@ -521,7 +521,7 @@ export default function Products({
 
                 <div className="flex items-center gap-3 bg-slate-50 border border-slate-200 focus-within:border-primary focus-within:bg-white rounded-xl px-4 py-3 transition-all">
 
-                  <Search className="h-4 w-4 text-slate-400 shrink-0" />
+                  <Search className="h-4 w-4 text-slate-600 shrink-0" />
 
                   <input
                     id="product-server-search"
@@ -537,7 +537,7 @@ export default function Products({
                         closeProductSearch();
                       }
                     }}
-                    className="w-full bg-transparent outline-none text-xs md:text-sm text-slate-800 placeholder:text-slate-400"
+                    className="w-full bg-transparent outline-none text-xs md:text-sm text-slate-800 placeholder:text-slate-600"
                   />
 
                   {searchLoading && (
@@ -549,7 +549,7 @@ export default function Products({
                       type="button"
                       onClick={() => handleProductSearch("")}
                       aria-label="Clear product search"
-                      className="text-slate-400 hover:text-slate-800 transition-colors"
+                      className="text-slate-600 hover:text-slate-800 transition-colors"
                     >
                       <X className="h-4 w-4" />
                     </button>
@@ -559,7 +559,7 @@ export default function Products({
                     type="button"
                     onClick={closeProductSearch}
                     aria-label="Close product search"
-                    className="text-slate-400 hover:text-rose-500 border-l border-slate-200 pl-3 transition-colors"
+                    className="text-slate-600 hover:text-rose-500 border-l border-slate-200 pl-3 transition-colors"
                   >
                     <X className="h-4 w-4" />
                   </button>
@@ -568,7 +568,7 @@ export default function Products({
 
                 <div className="flex flex-wrap justify-between items-center gap-2 px-1 mt-2">
 
-                  <span className="text-[9px] text-slate-400">
+                  <span className="text-[9px] text-slate-600">
                     {productSearch.trim().length === 0
                       ? "Enter a product name or model number to search the complete catalogue."
                       : productSearch.trim().length === 1
@@ -581,7 +581,7 @@ export default function Products({
                   </span>
 
                   {isSearchActive && (
-                    <span className="text-[9px] uppercase tracking-wider font-bold text-sky-600">
+                    <span className="text-[9px] uppercase tracking-wider font-bold text-sky-800">
                       SERVER SEARCH
                     </span>
                   )}
@@ -651,11 +651,13 @@ export default function Products({
                   </button>
                 )}
 
-                <span className="font-mono text-[9px] text-slate-400 uppercase font-bold tracking-wider whitespace-nowrap">
+                <span className="font-mono text-[9px] text-slate-600 uppercase font-bold tracking-wider whitespace-nowrap">
                   SORT BY:
                 </span>
 
                 <select
+                  id='productSortOption'
+                  required
                   value={productSortOption}
                   onChange={(e) =>
                     setProductSortOption(e.target.value)
@@ -710,12 +712,12 @@ export default function Products({
                   Search Results
                 </h2>
 
-                <p className="text-[10px] text-slate-400 mt-1">
+                <p className="text-[10px] text-slate-600 mt-1">
                   Results for "{productSearch}"
                 </p>
               </div>
 
-              <span className="text-[10px] text-sky-600 font-bold uppercase tracking-wider">
+              <span className="text-[10px] text-sky-800 font-bold uppercase tracking-wider">
                 Page {searchPage}
               </span>
 
@@ -952,7 +954,7 @@ export default function Products({
                       : "No Products Available"}
                   </h3>
 
-                  <p className="text-xs text-slate-400 mt-2">
+                  <p className="text-xs text-slate-600 mt-2">
                     {isSearchActive
                       ? `No products found for "${productSearch}". Try another product name or model number.`
                       : "There are no products available in this category."}
@@ -985,7 +987,7 @@ export default function Products({
               id="prevBtn"
               aria-label="Previous Button"
               onClick={handlePreviousPage}
-              className="bg-transparent hover:bg-primary text-primary hover:text-white px-5 py-2 rounded-lg font-semibold text-xs uppercase border cursor-pointer disabled:cursor-default disabled:border-slate-400 disabled:bg-transparent disabled:text-slate-400 border-primary hover:border-primary transition-all duration-300 flex items-center gap-1 shadow-sm"
+              className="bg-transparent hover:bg-primary text-primary hover:text-white px-5 py-2 rounded-lg font-semibold text-xs uppercase border cursor-pointer disabled:cursor-default disabled:border-slate-400 disabled:bg-transparent disabled:text-slate-600 border-primary hover:border-primary transition-all duration-300 flex items-center gap-1 shadow-sm"
               disabled={isPreviousDisabled}
             >
               <ChevronLeft className="h-5 w-5 font-semibold" />
@@ -997,7 +999,7 @@ export default function Products({
               id="nextBtn"
               aria-label="Next Button"
               onClick={handleNextPage}
-              className="bg-transparent hover:bg-primary text-primary hover:text-white px-5 py-2 rounded-lg font-semibold text-xs uppercase border cursor-pointer disabled:cursor-default disabled:border-slate-400 disabled:bg-transparent disabled:text-slate-400 border-primary hover:border-primary transition-all duration-300 flex items-center gap-1 shadow-sm"
+              className="bg-transparent hover:bg-primary text-primary hover:text-white px-5 py-2 rounded-lg font-semibold text-xs uppercase border cursor-pointer disabled:cursor-default disabled:border-slate-400 disabled:bg-transparent disabled:text-slate-600 border-primary hover:border-primary transition-all duration-300 flex items-center gap-1 shadow-sm"
               disabled={isNextDisabled || searchLoading}
             >
               <span>Next</span>

@@ -28,14 +28,14 @@ const OurLocation = ({ contactData, setToastMessage, setShowroomModalOpen }) => 
                         </h3>
 
                         <div className="flex items-start gap-3.5">
-                            <div className="w-9 h-9 rounded-lg bg-sky-50 text-primary flex items-center justify-center shrink-0 mt-0.5">
+                            <div className="w-9 h-9 rounded-lg bg-sky-50 text-slate-700 flex items-center justify-center shrink-0 mt-0.5">
                                 <MapPin className="h-5 w-5" />
                             </div>
                             <div>
                                 <h4 className="text-xs font-bold text-slate-800 uppercase tracking-wider mb-1">
                                     Physical Address
                                 </h4>
-                                <p className="text-xs text-slate-500 leading-relaxed font-sans whitespace-pre-line">
+                                <p className="text-xs text-slate-700 leading-relaxed font-sans whitespace-pre-line">
                                     {companyData.address.landmark} {" "}{companyData.address.street} {" "}{companyData.address.city}{" - "} {companyData.address.pin}
                                 </p>
                             </div>
@@ -49,7 +49,7 @@ const OurLocation = ({ contactData, setToastMessage, setShowroomModalOpen }) => 
                             <div>
                                 <h4 className="text-xs font-bold text-slate-800 uppercase tracking-wider mb-1 flex items-center gap-1.5">
                                     WhatsApp 24/7 Support
-                                    <span className="bg-emerald-100 text-emerald-800 text-[8px] font-extrabold px-1.5 py-0.5 rounded-full uppercase tracking-wider animate-pulse">24/7 SUPPORT</span>
+                                    <span className="bg-emerald-100 text-emerald-900 text-[10px] font-extrabold px-2 py-1 rounded-full uppercase tracking-wider">24/7 SUPPORT</span>
                                 </h4>
                                 <div className="flex justify-between gap-10">
                                     <Link to={`https://wa.me/${companyData?.supportPhone[0]}`} target="_blank" className="text-xs text-slate-700 font-mono font-bold hover:underline hover:text-primary-hover">
@@ -63,7 +63,7 @@ const OurLocation = ({ contactData, setToastMessage, setShowroomModalOpen }) => 
                         </div>
 
                         <div className="flex items-start gap-3.5">
-                            <div className="w-9 h-9 rounded-lg bg-sky-50 text-primary flex items-center justify-center shrink-0 mt-0.5">
+                            <div className="w-9 h-9 rounded-lg bg-sky-50 text-slate-700 flex items-center justify-center shrink-0 mt-0.5">
                                 <Phone className="h-5 w-5" />
                             </div>
                             <div>
@@ -84,7 +84,7 @@ const OurLocation = ({ contactData, setToastMessage, setShowroomModalOpen }) => 
                         </div>
 
                         <div className="flex items-start gap-3.5">
-                            <div className="w-9 h-9 rounded-lg bg-sky-50 text-primary flex items-center justify-center shrink-0 mt-0.5">
+                            <div className="w-9 h-9 rounded-lg bg-sky-50 text-slate-700 flex items-center justify-center shrink-0 mt-0.5">
                                 <Mail className="h-5 w-5" />
                             </div>
                             <div>
@@ -101,14 +101,14 @@ const OurLocation = ({ contactData, setToastMessage, setShowroomModalOpen }) => 
                         </div>
 
                         <div className="flex items-start gap-3.5">
-                            <div className="w-9 h-9 rounded-lg bg-sky-50 text-primary flex items-center justify-center shrink-0 mt-0.5">
+                            <div className="w-9 h-9 rounded-lg bg-sky-50 text-slate-700 flex items-center justify-center shrink-0 mt-0.5">
                                 <Clock className="h-5 w-5" />
                             </div>
                             <div>
                                 <h4 className="text-xs font-bold text-slate-800 uppercase tracking-wider mb-1">
                                     Operating Hours
                                 </h4>
-                                <p className="text-xs text-slate-500 leading-relaxed font-sans whitespace-pre-line">
+                                <p className="text-xs text-slate-700 leading-relaxed font-sans whitespace-pre-line">
                                     {displayHours}
                                 </p>
                             </div>
