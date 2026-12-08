@@ -77,10 +77,11 @@ const Hero = ({ heroSlideIndex, setHeroSlideIndex, setShowroomModalOpen, }) => {
     }
 
     return new URL(
-      `../assets/slides/${image}`,
+      `../assets/slide/${image}`,
       import.meta.url
     ).href;
   };
+
   return (
     <section className="relative min-h-[92vh] flex flex-col justify-between pt-28 pb-16 overflow-hidden border-b border-slate-900 bg-[#070913]">
       <div className="relative z-20 container mx-auto px-6 max-w-7xl flex-1 flex flex-col justify-center">

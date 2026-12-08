@@ -7,7 +7,7 @@ const BrandCard = memo(({ brand }) => {
         <img
           className="h-full w-full rounded-lg p-1 object-contain"
           src={`${brand?.image?.thumbnail}`}
-          alt={`${brand?.image?.alt} logo`}
+          alt={`${brand?.image?.alt}`}
           width="40"
           height="40"
           loading="lazy"

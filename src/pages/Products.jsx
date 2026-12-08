@@ -806,7 +806,7 @@ export default function Products({
                           {brands.map((brand) =>
                             brand.name === product?.brands?.[0]?.name ? (
                               <img
-                                className="h-10 aspect-square"
+                                className="h-9 aspect-square"
                                 key={brand?.id}
                                 src={brand?.image?.src}
                                 alt={brand?.image?.alt}
@@ -833,7 +833,7 @@ export default function Products({
                             e.stopPropagation();
                             toggleWishlist(product?.id);
                           }}
-                          className="absolute top-2.5 right-2.5 z-20 p-1 bg-white/90 hover:bg-white backdrop-blur-md rounded-full border border-slate-100 shadow-sm transition-all duration-300 hover:scale-110 cursor-pointer"
+                          className="absolute top-2.5 h-9 aspect-square right-2.5 z-20 p-1 bg-white/90 hover:bg-white backdrop-blur-md rounded-full border border-slate-100 shadow-sm transition-all duration-300 hover:scale-110 cursor-pointer"
                           title={
                             wishlist?.includes(product?.id)
                               ? "Remove from wishlist"

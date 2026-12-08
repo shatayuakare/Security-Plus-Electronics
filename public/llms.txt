@@ -61,6 +61,7 @@ For Woston-branded products, prefer the relevant live product page on the Woston
 - [Robots.txt](https://securityplus.in/robots.txt): Website crawler directives and sitemap discovery.
 - [XML Sitemap](https://securityplus.in/sitemap.xml): Canonical URL discovery for search engines and automated agents.
 - [AI Access Policy](https://securityplus.in/.well-known/ai.txt): Machine-readable AI and agent access policy.
+- [AI Catalog](https://securityplus.in/.well-known/ai-catalog.json): Ai Catalog .
 
 ## Optional
 

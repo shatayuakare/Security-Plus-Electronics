@@ -12,7 +12,7 @@ import {
 } from "lucide-react";
 import axios from "axios";
 const PageHeading = lazy(() => import("../components/PageHeading"));
-const logo = lazy(() => import("../assets/images/logo.avif"));
+import logo from "../assets/images/logo.avif";
 
 
 const WORDPRESS_API =
