@@ -77,10 +77,11 @@ const Hero = ({ heroSlideIndex, setHeroSlideIndex, setShowroomModalOpen, }) => {
     }
 
     return new URL(
-      `../assets/slides/${image}`,
+      `../assets/slide/${image}`,
       import.meta.url
     ).href;
   };
+
   return (
     <section className="relative min-h-[92vh] flex flex-col justify-between pt-28 pb-16 overflow-hidden border-b border-slate-900 bg-[#070913]">
       <div className="relative z-20 container mx-auto px-6 max-w-7xl flex-1 flex flex-col justify-center">
@@ -161,7 +162,7 @@ const Hero = ({ heroSlideIndex, setHeroSlideIndex, setShowroomModalOpen, }) => {
                       {slide.description}
                     </p>
 
-                    <div className="flex flex-col sm:flex-row gap-4 pt-4 w-full sm:w-auto">
+                    <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
                       {slide.btnLink && slide.btnLink !== "none" && (
                         <Link to={`${slide.btnLink}`} className={`${idx === 1
                           ? "bg-emerald-600 hover:bg-emerald-500 shadow-lg shadow-emerald-500/20"
@@ -182,9 +183,9 @@ const Hero = ({ heroSlideIndex, setHeroSlideIndex, setShowroomModalOpen, }) => {
 
                       {slide.btnText2 && (
                         <button id='bookBtn'
-                          aria-label="Book Button"
+                          aria-label="Schedule a showroom visit and product demonstration"
                           onClick={triggerShowroomModal}
-                          className="bg-white/5 hover:bg-white/10 text-white px-8 py-4 font-sans font-bold text-xs tracking-widest uppercase border border-white/10 transition-all duration-300 flex items-center justify-center gap-2 rounded-xl cursor-pointer shadow-sm"
+                          className="bg-white/5 hover:bg-white/10 text-white px-8 py-4 min-h-[48px] min-w-[48px] inline-flex items-center justify-center font-sans font-bold text-xs tracking-widest uppercase rounded-xl transition-all duration-300 cursor-pointer"
                         >
                           <Calendar
                             className={`h-4 w-4 ${idx === 1
@@ -210,11 +211,13 @@ const Hero = ({ heroSlideIndex, setHeroSlideIndex, setShowroomModalOpen, }) => {
                     <div className={`relative float-end w-96 h-96 rounded-3xl bg-slate-900/30 border border-slate-800 flex  flex-col justify-center items-center overflow-hidden`}  >
                       {slide.image ? (
                         <img
+                          srcSet={`${getSlideImage(slide.image)}  215w, ${getSlideImage(slide.image)}  430w, ${getSlideImage(slide.image)}  1332w`}
                           src={
                             slide.image !== ""
                               ? getSlideImage(slide.image)
                               : "https://noviatic.com/wp-content/uploads/2026/04/placeholder-image-2-1.jpg"
                           }
+                          sizes="(max-width: 600px) 215px, 215px"
                           alt={slide.title?.replace(/<[^>]*>/g, "") || `Slide ${idx + 1}`}
                           className="w-full h-full border-red-500 object-cover"
                           decoding="async"

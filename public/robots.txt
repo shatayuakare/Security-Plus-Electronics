@@ -32,10 +32,9 @@ Allow: /llms.txt
 Allow: /llms-small.txt
 Allow: /llms-full.txt
 Allow: /.well-known/ai.txt
+Allow: /.well-known/ai-catalog.json
 
 # Private/admin paths
 Disallow: /admin/
-Disallow: /wp-admin/
-Disallow: /wp-login.php
 
 Sitemap: https://securityplus.in/sitemap.xml

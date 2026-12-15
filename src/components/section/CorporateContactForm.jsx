@@ -134,7 +134,7 @@ const CorporateContactForm = ({ setToastMessage }) => {
                                 <label className="text-[10px] font-bold text-slate-600 uppercase tracking-wider block">
                                     Mobile Number *
                                 </label>
-                                {errors.phone ? (<span className="text-[9px] text-red-500 font-bold font-sans">{errors.phone}</span>) : !errors.phone ? (<span className="text-[9px] text-emerald-600 font-bold font-sans">✓ Verified Format</span>) : null}
+                                {errors.phone ? (<span className="text-[9px] text-red-500 font-bold font-sans">{errors.phone}</span>) : !errors.phone ? (<span className="text-[9px] text-emerald-800 font-bold font-sans">✓ Verified Format</span>) : null}
                             </div>
                             <input type="tel" required placeholder="+91 XXXXX XXXXX" value={quationEnquiryForm.phone} onChange={(e) => setQuationEnquiryForm({ ...quationEnquiryForm, phone: e.target.value })} className={`w-full bg-white border px-4 py-3 rounded-xl text-xs text-slate-900 focus:outline-none transition-colors ${errors.phone
                                 ? "border-red-500 focus:border-red-500 bg-red-50/20"
@@ -147,7 +147,7 @@ const CorporateContactForm = ({ setToastMessage }) => {
                                 <label className="text-[10px] font-bold text-slate-600 uppercase tracking-wider block">
                                     Email Address *
                                 </label>
-                                {errors.email ? (<span className="text-[9px] text-red-500 font-bold font-sans">{errors.email}</span>) : !errors.email ? (<span className="text-[9px] text-emerald-600 font-bold font-sans">✓ Verified Format</span>) : null}
+                                {errors.email ? (<span className="text-[9px] text-red-500 font-bold font-sans">{errors.email}</span>) : !errors.email ? (<span className="text-[9px] text-emerald-800 font-bold font-sans">✓ Verified Format</span>) : null}
                             </div>
                             <input type="email" required placeholder="name@company.com" value={quationEnquiryForm.email} onChange={(e) => setQuationEnquiryForm({ ...quationEnquiryForm, email: e.target.value })} className={`w-full bg-white border px-4 py-3 rounded-xl text-xs text-slate-900 focus:outline-none transition-colors ${errors.email
                                 ? "border-red-500 focus:border-red-500 bg-red-50/20"

@@ -206,8 +206,8 @@ export default function ContactUs({ setToastMessage, setContactData }) {
                 </div>
 
                 <div className="space-y-1.5">
-                  <label className="text-[10px] font-bold text-slate-500 uppercase tracking-wider font-sans">Select Department</label>
-                  <select value={contactForm.department} onChange={(e) => setContactForm(prev => ({ ...prev, department: e.target.value }))} className="w-full bg-slate-50 border border-slate-200 px-4 py-3 text-xs text-slate-800 focus:outline-none focus:border-primary focus:bg-white rounded-xl transition-all font-sans font-semibold">
+                  <label htmlFor='department' className="text-[10px] font-bold text-slate-500 uppercase tracking-wider font-sans">Select Department</label>
+                  <select required id='department' value={contactForm.department} onChange={(e) => setContactForm(prev => ({ ...prev, department: e.target.value }))} className="w-full bg-slate-50 border border-slate-200 px-4 py-3 text-xs text-slate-800 focus:outline-none focus:border-primary focus:bg-white rounded-xl transition-all font-sans font-semibold">
                     <option value="sales">Showroom Sales &amp; Sizing Quotations</option>
                     <option value="technical">Technical Support &amp; Network Audits</option>
                     <option value="support">Emergency Maintenance &amp; Repair</option>

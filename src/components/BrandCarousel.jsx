@@ -8,9 +8,11 @@ const BrandCard = memo(({ brand }) => {
         <OptimizedImage
           src={`${brand?.image?.thumbnail}`}
           alt={`${brand?.image?.alt}`}
-          width={40}
-          height={40}
-          className="h-full w-full rounded-lg p-1 object-contain"
+          width="40"
+          height="40"
+          loading="lazy"
+          decoding="async"
+          fetchPriority="high"
         />
       </div>
 
