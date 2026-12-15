@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import axios from "axios";
+import SectionHeading from "../SectionHeading";
 
 const BLOG_API =
     "https://woston.in/?rest_route=%2Fwp%2Fv2%2Fposts";
@@ -96,15 +97,16 @@ const OurThought = () => {
             <div className="max-w-7xl mx-auto">
 
                 {/* SECTION HEADER */}
+                <SectionHeading tagline={"SYSTEM INTEGRITY INSIGHTS"} title={"Our Thought Leadership"} description={"Technology briefings, industry perspectives and actionable insights shaping the future of security and infrastructure."} />
 
-                <div className="text-center mb-16">
+                {/* <div className="text-center mb-16">
 
                     <span className="font-mono text-xs font-bold text-primary uppercase tracking-widest block mb-2">
-                        SYSTEM INTEGRITY INSIGHTS
+                        
                     </span>
 
                     <h2 className="text-3xl md:text-5xl font-sans font-bold text-slate-900 tracking-tight">
-                        Our Thought Leadership
+                        
                     </h2>
 
                     <p className="text-slate-500 mt-2 text-sm max-w-xl mx-auto">
@@ -113,7 +115,7 @@ const OurThought = () => {
                         security and infrastructure.
                     </p>
 
-                </div>
+                </div> */}
 
                 {/* BLOG GRID */}
 
