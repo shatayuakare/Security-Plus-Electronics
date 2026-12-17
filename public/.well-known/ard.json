@@ -1,0 +1,22 @@
+{
+    "specVersion": "1.0",
+    "entries": [
+        {
+            "identifier": "urn:air:securityplus.in:website:security-plus-electronics",
+            "displayName": "Security Plus Electronics",
+            "type": "text/html",
+            "url": "https://securityplus.in/",
+            "description": "Official website of Security Plus Electronics, Nagpur, Maharashtra, offering CCTV cameras, video surveillance, networking products, IT hardware and security solutions.",
+            "representativeQueries": [
+                "Where can I buy CCTV cameras in Nagpur?",
+                "Find CCTV and networking products at Security Plus Electronics",
+                "What security and surveillance solutions does Security Plus Electronics offer?"
+            ],
+            "capabilities": [
+                "Website",
+                "ProductDiscovery",
+                "BusinessInformation"
+            ]
+        }
+    ]
+}

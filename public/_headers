@@ -1,0 +1,4 @@
+# ARD manifest: allow discovery services to fetch the public JSON file
+/.well-known/ard.json
+  Access-Control-Allow-Origin: *
+  Content-Type: application/json; charset=utf-8

@@ -9,22 +9,14 @@ import { Navigate, Route, Routes, useLocation } from "react-router-dom"
 const BrandCarousel = lazy(() => import("./components/BrandCarousel"))
 const ProductCategories = lazy(() => import("./components/section/ProductCategories"))
 
-// Import pages
-// const AboutUs = lazy(() => import("./pages/AboutUs.jsx"));
-// const ContactUs = lazy(() => import("./pages/ContactUs.jsx"));
-// const Careers = lazy(() => import("./pages/Careers.jsx"));
-// const Blogs = lazy(() => import("./pages/Blogs.jsx"));
-// const Gallery = lazy(() => import("./pages/Gallery.jsx"));
-// const TermsAndConditions = lazy(() => import("./pages/TermAndCondition.jsx"));
-// const Products = lazy(() => import("./pages/Products.jsx"));
-
-import AboutUs from "./pages/AboutUs.jsx";
-import ContactUs from "./pages/ContactUs.jsx";
-import Careers from "./pages/Careers.jsx";
-import Blogs from "./pages/Blogs.jsx";
-import Gallery from "./pages/Gallery.jsx";
-import TermsAndConditions from "./pages/TermAndCondition.jsx";
-import Products from "./pages/Products.jsx";
+// Load route pages only when their route is visited.
+const AboutUs = lazy(() => import("./pages/AboutUs.jsx"));
+const ContactUs = lazy(() => import("./pages/ContactUs.jsx"));
+const Careers = lazy(() => import("./pages/Careers.jsx"));
+const Blogs = lazy(() => import("./pages/Blogs.jsx"));
+const Gallery = lazy(() => import("./pages/Gallery.jsx"));
+const TermsAndConditions = lazy(() => import("./pages/TermAndCondition.jsx"));
+const Products = lazy(() => import("./pages/Products.jsx"));
 
 // Import modular section page
 import Header from "./components/Header";
@@ -56,6 +48,41 @@ const fadeIn = {
   viewport: { once: true, margin: "-100px" },
   transition: { duration: 0.8, ease: "easeOut" }
 };
+
+// Render below-the-fold sections only when they approach the viewport.
+function LazySection({ children, minHeight = "200px", rootMargin = "300px 0px" }) {
+  const sectionRef = useRef(null);
+  const [shouldRender, setShouldRender] = useState(false);
+
+  useEffect(() => {
+    const element = sectionRef.current;
+    if (!element || shouldRender) return;
+
+    if (!("IntersectionObserver" in window)) {
+      setShouldRender(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setShouldRender(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin, threshold: 0 }
+    );
+
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, [shouldRender, rootMargin]);
+
+  return (
+    <div ref={sectionRef} style={{ minHeight }}>
+      {shouldRender ? children : null}
+    </div>
+  );
+}
 
 function App() {
   const location = useLocation();
@@ -608,24 +635,36 @@ function App() {
             <Route path="/" element={<motion.div {...fadeIn} initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
               <Hero heroSlideIndex={heroSlideIndex} setShowroomExperience={setShowroomExperience} setHeroSlideIndex={setHeroSlideIndex} setShowroomModalOpen={setShowroomModalOpen} />
 
-              <Suspense fallback={<div className="min-h-50" />}>
-                <BrandCarousel />
-              </Suspense>
-              <Suspense fallback={<div className="min-h-[80vh]" />}>
-                <ProductCategories loadedImages={loadedImages} setLoadedImages={setLoadedImages} />
-              </Suspense>
-              <Suspense fallback={<div className="min-h-[50vh]" />}>
-                <ReelSection />
-              </Suspense>
-              <Suspense fallback={<div className="min-h-[50vh]" />}>
-                <OurThought />
-              </Suspense>
-              <Suspense fallback={<div className="min-h-[50vh]" />}>
-                <OurLocation contactData={contactData} setShowroomModalOpen={setShowroomModalOpen} setToastMessage={setToastMessage} />
-              </Suspense>
-              <Suspense fallback={<div className="min-h-[50vh]" />}>
-                <FAQSection />
-              </Suspense>
+              <LazySection minHeight="200px">
+                <Suspense fallback={<div className="min-h-50" />}>
+                  <BrandCarousel />
+                </Suspense>
+              </LazySection>
+              <LazySection minHeight="80vh">
+                <Suspense fallback={<div className="min-h-[80vh]" />}>
+                  <ProductCategories loadedImages={loadedImages} setLoadedImages={setLoadedImages} />
+                </Suspense>
+              </LazySection>
+              <LazySection minHeight="50vh">
+                <Suspense fallback={<div className="min-h-[50vh]" />}>
+                  <ReelSection />
+                </Suspense>
+              </LazySection>
+              <LazySection minHeight="50vh">
+                <Suspense fallback={<div className="min-h-[50vh]" />}>
+                  <OurThought />
+                </Suspense>
+              </LazySection>
+              <LazySection minHeight="50vh">
+                <Suspense fallback={<div className="min-h-[50vh]" />}>
+                  <OurLocation contactData={contactData} setShowroomModalOpen={setShowroomModalOpen} setToastMessage={setToastMessage} />
+                </Suspense>
+              </LazySection>
+              <LazySection minHeight="50vh">
+                <Suspense fallback={<div className="min-h-[50vh]" />}>
+                  <FAQSection />
+                </Suspense>
+              </LazySection>
             </motion.div>} />
 
             <Route path="/products" element={<Products products={products} toggleWishlist={toggleWishlist} setInquiryList={setInquiryList} setCurrentPage={setCurrentPage} wishlist={wishlist} currentPage={currentPage} setSelectedProductForQuickView={setSelectedProductForQuickView} />} />

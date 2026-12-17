@@ -632,8 +632,10 @@ const Blogs = ({
                           <div className="flex items-center gap-2.5 min-w-0">
                             {post.authorAvatar ? (
                               <img
+                                srcSet={`$(logo)`}
                                 src={logo || post.authorAvatar}
                                 alt={post.author}
+                                sizes={`${post.sizes}`}
                                 className="w-8 h-8 rounded-full object-cover shrink-0"
                               />
                             ) : (

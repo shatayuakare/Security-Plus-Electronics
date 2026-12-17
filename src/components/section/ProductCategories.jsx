@@ -56,7 +56,11 @@ const ProductCategories = ({ loadedImages, setLoadedImages }) => {
               {!loadedImages[category.id] && (<div className="absolute inset-0 flex items-center justify-center bg-slate-50 z-0">
                 <div className="w-8 h-8 border-2 border-primary border-t-transparent rounded-full animate-spin"></div>
               </div>)}
-              <img src={new URL(`../../assets/images/categories/${category.image}`, import.meta.url).href} alt={category.title} loading="lazy" onLoad={() => setLoadedImages(prev => ({ ...prev, [category.id]: true }))} className={`w-full h-full object-cover transition-all duration-700 group-hover:scale-105 ${loadedImages[category.id] ? "opacity-100 scale-100" : "opacity-0 scale-95"}`} referrerPolicy="no-referrer" />
+              <img
+                srcSet={`${new URL(`../../assets/images/categories/${category.image}`, import.meta.url).href} 215w, ${new URL(`../../assets/images/categories/${category.image}`, import.meta.url).href} 430w`}
+                src={new URL(`../../assets/images/categories/${category.image}`, import.meta.url).href}
+                sizes={`(max-width: 600px) 215px, 430px`}
+                alt={category.title} loading="lazy" onLoad={() => setLoadedImages(prev => ({ ...prev, [category.id]: true }))} className={`w-full h-full object-cover transition-all duration-700 group-hover:scale-105 ${loadedImages[category.id] ? "opacity-100 scale-100" : "opacity-0 scale-95"}`} referrerPolicy="no-referrer" />
             </div>
 
             <div className="p-6 flex-1 flex flex-col justify-between">
@@ -77,7 +81,7 @@ const ProductCategories = ({ loadedImages, setLoadedImages }) => {
                 </p>
 
                 <div className="space-y-2  border-t border-b border-slate-100 py-4">
-                  <span className="text-[9px] font-bold text-primary uppercase tracking-widest  mb-1">
+                  <span className="text-[9px] font-bold text-primary uppercase tracking-widest mb-1">
                     KEY SPECIFICATIONS
                   </span>
                   <div className="grid grid-cols-1 gap-1">
