@@ -22,12 +22,12 @@ const Footer = () => {
                                             </h2>
                                             <div className="flex items-center gap-2">
 
-                                                <span className="h-px w-14.5 bg-sky-500"></span>
+                                                <span className="h-px w-14.5 bg-sky-700"></span>
 
                                                 <span className="text-[10px] font-bold text-sky-300 uppercase tracking-[0.2em] font-sans">
                                                     CCTV Mall
                                                 </span>
-                                                <span className="h-px w-14.5 bg-sky-500"></span>
+                                                <span className="h-px w-14.5 bg-sky-700"></span>
 
                                             </div>
 
@@ -48,7 +48,7 @@ const Footer = () => {
                             {/* Location */}
                             <div className="flex items-center gap-2 mt-6">
 
-                                <div className="w-10 h-10 rounded-lg bg-sky-500/10 border border-sky-500/20 flex items-center justify-center">
+                                <div className="w-10 h-10 rounded-lg bg-sky-700/10 border border-sky-500/20 flex items-center justify-center">
                                     <MapPin className="rounded-full text-sky-300" />
                                 </div>
 
@@ -215,13 +215,13 @@ const Footer = () => {
                                     Terms of Service
                                 </Link>
 
-                                <a
-                                    href="#"
+                                <Link
+                                    to={"#"}
                                     className="group flex items-center gap-2 text-xs text-slate-300 hover:text-white transition-colors font-sans"
                                 >
                                     <span className="w-0 group-hover:w-2 h-px bg-sky-400 transition-all duration-200"></span>
                                     SLA Agreements
-                                </a>
+                                </Link>
 
                             </div>
 
@@ -260,7 +260,7 @@ const Footer = () => {
 
                                 <span className="absolute inline-flex h-full w-full rounded-full bg-sky-400 opacity-50 animate-ping"></span>
 
-                                <span className="relative inline-flex h-2 w-2 rounded-full bg-sky-500"></span>
+                                <span className="relative inline-flex h-2 w-2 rounded-full bg-sky-700"></span>
 
                             </span>
 

@@ -2,7 +2,6 @@ import { ArrowRight } from "lucide-react";
 import { motion } from "motion/react";
 import { Link } from "react-router-dom";
 import PRODUCT_CATEGORIES from "../../json/productCategories.json"
-import { useState } from "react";
 import SectionHeading from "../SectionHeading";
 
 const fadeInUp = {

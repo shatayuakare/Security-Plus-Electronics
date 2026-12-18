@@ -47,10 +47,10 @@ export const SEOManager = () => {
                     }
                 };
                 break;
-            case "/about":
+            case "/about-us":
                 title = "About Us & 2-Hour SLA Onsite Support | Security Plus Electronics Nagpur";
                 description = "Founded in 2005 in Nagpur, SPE is Central India's premier multi-brand security integrator. Learn about our state-of-the-art physical showroom, gold-partner certifications, and signature 2-hour onsite field SLA support guarantee.";
-                keywords = "CCTV showroom Nagpur, Security Plus Electronics history, trusted security systems integrator, Nagpur surveillance company, Hikvision gold partner, Dahua distributor Maharashtra";
+                keywords = "Security Plus Electronics Nagpur, CCTV shop in Nagpur, CCTV Mall Nagpur, CCTV cameras, CCTV distributor, security systems, networking products, CCTV showroom Nagpur, Security Plus Electronics history, trusted security systems integrator, Nagpur surveillance company, Hikvision gold partner, Dahua distributor Maharashtra";
                 schemaJson = {
                     "@context": "https://schema.org",
                     "@type": "AboutPage",

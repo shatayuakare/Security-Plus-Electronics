@@ -7,9 +7,9 @@ const PageHeading = ({ tagline, title, description }) => {
         <div className="text-center mb-12">
 
             <span className="inline-flex items-center gap-2 text-[10px] font-bold tracking-[0.2em] uppercase text-sky-600 mb-4">
-                <span className="w-5 h-px bg-sky-500" />
+                <span className="w-5 h-px bg-sky-700" />
                 {tagline}
-                <span className="w-5 h-px bg-sky-500" />
+                <span className="w-5 h-px bg-sky-700" />
             </span>
 
             <h1

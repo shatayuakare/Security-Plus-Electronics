@@ -4,15 +4,17 @@ export const PRODUCT_API = "https://woston.in/wp-json/wc/store/v1/products";
 
 export const BRAND_API = "https://woston.in/wp-json/wc/store/v1/products/brands";
 
-
 export const BLOG_API = "https://woston.in/?rest_route=%2Fwp%2Fv2%2Fposts";
 
 export const companyData = {
     logo: logo,
     name: "Security Plus Electronics",
     subName: "CCTV Mall",
+    found: 2006,
     url: "https://securityplus.in",
-    supportEmail: ["info@securityplus.in", "admin@securityplus.in"],
+    supportEmail: [
+        "info@securityplus.in",
+        "admin@securityplus.in"],
     supportPhone: ["9373456746", "9011964620"],
     address: {
         landmark: "Besides P.S. Home Appliances, Main Rd, opposite Naresh Hardware, Sahu Colony",

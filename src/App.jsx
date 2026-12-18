@@ -669,7 +669,7 @@ function App() {
 
             <Route path="/products" element={<Products products={products} toggleWishlist={toggleWishlist} setInquiryList={setInquiryList} setCurrentPage={setCurrentPage} wishlist={wishlist} currentPage={currentPage} setSelectedProductForQuickView={setSelectedProductForQuickView} />} />
             <Route path="/blogs" element={<Blogs setToastMessage={setToastMessage} setSelectedBlog={setSelectedBlog} />} />
-            <Route path="/about" element={<AboutUs />} />
+            <Route path="/about-us" element={<AboutUs />} />
             <Route path="/contact" element={<ContactUs setContactData={setContactData} setToastMessage={setToastMessage} />} />
             <Route path="/gallery" element={<Gallery galleryItems={GALLERY_ITEMS} />} />
             <Route path="/career" element={<Careers careerApplications={careerApplications} setCareerApplications={setCareerApplications} setToastMessage={setToastMessage} />} />
@@ -708,8 +708,6 @@ function App() {
               path="/map"
               element={<ExternalRedirect url={companyData.map} />}
             />
-
-
             <Route path="/*" element={<Navigate to="/" replace />} />
           </Routes>
         </Suspense>
