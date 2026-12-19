@@ -255,7 +255,7 @@ const Header = ({ wishlist, products = [], toggleWishlist, wishlistDropdownOpen,
                   Products
                 </Link>
                 <Link to={"/articles"} onClick={() => { setMobileMenuOpen(false); window.scrollTo(0, 0); }} className={`py-2 text-left border-b border-slate-850 font-sans font-bold text-xs tracking-wider uppercase ${location.pathname === "products" ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
-                  Blogs
+                  Article
                 </Link>
                 <Link to={"/about-us"} onClick={() => { setMobileMenuOpen(false); window.scrollTo(0, 0); }} className={`py-2 text-left border-b border-slate-850 font-sans font-bold text-xs tracking-wider uppercase ${location.pathname === "about" ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
                   About Us
