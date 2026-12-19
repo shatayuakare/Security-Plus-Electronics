@@ -50,39 +50,39 @@ const fadeIn = {
 };
 
 // Render below-the-fold sections only when they approach the viewport.
-function LazySection({ children, minHeight = "200px", rootMargin = "300px 0px" }) {
-  const sectionRef = useRef(null);
-  const [shouldRender, setShouldRender] = useState(false);
+// function LazySection({ children, minHeight = "200px", rootMargin = "300px 0px" }) {
+//   const sectionRef = useRef(null);
+//   const [shouldRender, setShouldRender] = useState(false);
 
-  useEffect(() => {
-    const element = sectionRef.current;
-    if (!element || shouldRender) return;
+//   useEffect(() => {
+//     const element = sectionRef.current;
+//     if (!element || shouldRender) return;
 
-    if (!("IntersectionObserver" in window)) {
-      setShouldRender(true);
-      return;
-    }
+//     if (!("IntersectionObserver" in window)) {
+//       setShouldRender(true);
+//       return;
+//     }
 
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setShouldRender(true);
-          observer.disconnect();
-        }
-      },
-      { rootMargin, threshold: 0 }
-    );
+//     const observer = new IntersectionObserver(
+//       ([entry]) => {
+//         if (entry.isIntersecting) {
+//           setShouldRender(true);
+//           observer.disconnect();
+//         }
+//       },
+//       { rootMargin, threshold: 0 }
+//     );
 
-    observer.observe(element);
-    return () => observer.disconnect();
-  }, [shouldRender, rootMargin]);
+//     observer.observe(element);
+//     return () => observer.disconnect();
+//   }, [shouldRender, rootMargin]);
 
-  return (
-    <div ref={sectionRef} style={{ minHeight }}>
-      {shouldRender ? children : null}
-    </div>
-  );
-}
+//   return (
+//     <div ref={sectionRef} style={{ minHeight }}>
+//       {shouldRender ? children : null}
+//     </div>
+//   );
+// }
 
 function App() {
   const location = useLocation();
@@ -625,6 +625,20 @@ function App() {
 
     return null;
   };
+
+
+  function LazySection({ children, minHeight = "200px", rootMargin = "300px 0px" }) {
+    const sectionRef = useRef(null);
+    const [shouldRender, setShouldRender] = useState(false);
+
+    // IntersectionObserver...
+
+    return (
+      <div ref={sectionRef} style={{ minHeight }}>
+        {shouldRender ? children : null}
+      </div>
+    );
+  }
   return (
     <>
       <Header wishlist={wishlist} products={products} toggleWishlist={toggleWishlist} wishlistDropdownOpen={wishlistDropdownOpen} setWishlistDropdownOpen={setWishlistDropdownOpen} dropdownSubView={dropdownSubView} setDropdownSubView={setDropdownSubView} setToastMessage={setToastMessage} setSelectedProductForQuickView={setSelectedProductForQuickView} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} inquiryList={inquiryList} accountRef={accountRef} mobileHamburgerRef={mobileHamburgerRef} mobileMenuRef={mobileMenuRef} />
