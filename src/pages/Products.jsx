@@ -182,27 +182,6 @@ export default function Products({
     },
     "review_count": 0,
     "permalink": "https://woston.in/brands/artis/"
-  },
-  {
-    "id": 2048,
-    "name": "Beetel",
-    "slug": "beetel",
-    "description": "",
-    "parent": 0,
-    "count": 1,
-    "image": {
-      "id": 10772,
-      "src": "https://woston.in/wp-content/uploads/2026/06/Beetel-logo.jpg",
-      "thumbnail": "https://woston.in/wp-content/uploads/2026/06/Beetel-logo.jpg",
-      "srcset": "https://woston.in/wp-content/uploads/2026/06/Beetel-logo.jpg 200w, https://woston.in/wp-content/uploads/2026/06/Beetel-logo-150x150.jpg 150w, https://woston.in/wp-content/uploads/2026/06/Beetel-logo-100x100.jpg 100w, https://woston.in/wp-content/uploads/2026/06/Beetel-logo-50x50.jpg 50w",
-      "sizes": "(max-width: 200px) 100vw, 200px",
-      "thumbnail_srcset": "https://woston.in/wp-content/uploads/2026/06/Beetel-logo.jpg 200w, https://woston.in/wp-content/uploads/2026/06/Beetel-logo-150x150.jpg 150w, https://woston.in/wp-content/uploads/2026/06/Beetel-logo-100x100.jpg 100w, https://woston.in/wp-content/uploads/2026/06/Beetel-logo-50x50.jpg 50w",
-      "thumbnail_sizes": "(max-width: 200px) 100vw, 200px",
-      "name": "Beetel logo",
-      "alt": "Beetel logo"
-    },
-    "review_count": 0,
-    "permalink": "https://woston.in/brands/beetel/"
   }]);
 
   const [productCategoryFilter, setProductCategoryFilter] =
@@ -628,7 +607,6 @@ export default function Products({
               <div className="flex items-center gap-2.5 w-full lg:w-auto self-stretch lg:self-auto shrink-0 justify-end">
 
                 {/* SEARCH TOGGLE */}
-
                 {!isSearchOpen ? (
                   <button
                     type="button"
@@ -765,9 +743,7 @@ export default function Products({
                     <div>
 
                       {/* BRAND AND CATEGORY */}
-
                       <div className="flex justify-between items-center mb-2 text-[9px] text-slate-500 font-bold">
-
                         <h2 className="uppercase border border-sky-100 tracking-wider px-2.5 py-1 bg-sky-50 text-sky-700 rounded-lg">
                           {product?.brands?.length > 0
                             ? product.brands[0]?.name
@@ -908,7 +884,15 @@ export default function Products({
 
                         {/* QUICK VIEW */}
 
-                        <button
+                        <Link
+                          to={`/products/${product.slug}`}
+                          id={`product-details-${product.id}`}
+                          className="bg-sky-50 hover:bg-sky-100 text-sky-700 border border-sky-100/50 px-3 py-1.5 text-[9px] font-bold uppercase transition-all duration-300 rounded-xl flex items-center gap-1 cursor-pointer"
+                        >
+                          <Eye className="h-3.5 w-3.5 text-primary" />
+                          Quick View
+                        </Link>
+                        {/* <button
                           type="button"
                           aria-label="Quick View Button"
                           id={`quick-view-btn-footer-${product.id}`}
@@ -920,7 +904,7 @@ export default function Products({
                         >
                           <Eye className="h-3.5 w-3.5 text-primary" />
                           Quick View
-                        </button>
+                        </button> */}
 
                         {/* PURCHASE */}
 

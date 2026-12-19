@@ -191,8 +191,7 @@ const OurThought = () => {
                                             </span>
 
                                             <Link
-                                                to={`/blogs/`}
-                                                // to={`/blogs/${thought.slug}`}
+                                                to={`/articles/${thought.slug}`}
                                                 className="flex items-center gap-1 text-xs font-bold text-primary font-mono hover:text-sky-700 transition-colors"
                                             >
                                                 READ ARTICLE
@@ -225,7 +224,7 @@ const OurThought = () => {
                 <div className="flex justify-center mt-12">
 
                     <Link
-                        to="/blogs"
+                        to="/articles"
                         className="group bg-primary hover:bg-sky-700 text-white font-bold font-sans py-3 px-8 rounded-xl transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
                     >
                         <span>BROWSE ALL ARTICLES</span>

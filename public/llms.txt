@@ -46,7 +46,7 @@ Product areas include CCTV cameras, IP/HD/Wi-Fi/4G cameras, DVR/NVR, networking 
 
 ## News and Updates
 
-- [Blogs and Updates](https://securityplus.in/blogs): Product arrivals, technology updates, security guidance and business news.
+- [Blogs and Updates](https://securityplus.in/articles): Product arrivals, technology updates, security guidance and business news.
 
 Topics covered include TP-Link VIGI NVRs, Seagate surveillance hard drives, LG monitors, Daichi networking products, 4G cameras and CP PLUS surveillance products.
 

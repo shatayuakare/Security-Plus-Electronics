@@ -84,7 +84,7 @@ export const SEOManager = () => {
                     "description": description
                 };
                 break;
-            case "/blogs":
+            case "/articles":
                 title = "Security Tech Guides & CCTV System Isolation | SPE Security Academy";
                 description = "Learn from Nagpur's top security engineers. Read in-depth technical guides on CCTV VLAN network isolation, high-performance NVR RAID configurations, and backup UPS sizing calculators.";
                 keywords = "CCTV network security guide, NVR RAID configuration tutorial, surveillance VLAN setup, biometric database backup, how to install IP security camera, fiber ring network architecture";

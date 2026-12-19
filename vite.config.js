@@ -1,25 +1,39 @@
+
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import tailwindcss from "@tailwindcss/vite"
-import { visualizer } from "rollup-plugin-visualizer";
+import tailwindcss from '@tailwindcss/vite'
+import { visualizer } from 'rollup-plugin-visualizer'
 
-export default defineConfig({
-  plugins: [react(), tailwindcss(), visualizer({
-    filename: "dist/stats.html",
+const bundleVisualizer = {
+  ...visualizer({
+    filename: 'dist/stats.html',
+    template: 'treemap',
     open: true,
     gzipSize: true,
-    brotliSize: true
-  })],
+    brotliSize: true,
+  }),
+  apply: 'build',
+}
+
+export default defineConfig({
+  plugins: [
+    react(),
+    tailwindcss(),
+    bundleVisualizer,
+  ],
+
   resolve: {
     alias: {
-      "@": "/src",
+      '@': '/src',
     },
   },
+
   build: {
     minify: 'oxc',
     sourcemap: false,
     cssCodeSplit: true,
   },
+
   server: {
     proxy: {
       '/wp-json': {
@@ -28,5 +42,5 @@ export default defineConfig({
         secure: false,
       },
     },
-  }
+  },
 })

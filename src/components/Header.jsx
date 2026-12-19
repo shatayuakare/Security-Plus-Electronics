@@ -63,11 +63,11 @@ const Header = ({ wishlist, products = [], toggleWishlist, wishlistDropdownOpen,
           <Link to={"/"} onClick={() => { window.scrollTo(0, 0); }} className={`transition-all duration-200 cursor-pointer ${location.pathname === "/" ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
             Home
           </Link>
-          <Link to={"/products"} onClick={() => { window.scrollTo(0, 0); }} className={`transition-all duration-200 cursor-pointer ${location.pathname === "/products" ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
+          <Link to={"/products"} onClick={() => { window.scrollTo(0, 0); }} className={`transition-all duration-200 cursor-pointer ${location.pathname === "/products" || location.pathname.startsWith("/products/") ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
             Products
           </Link>
-          <Link to={"/blogs"} onClick={() => { window.scrollTo(0, 0); }} className={`transition-all duration-200 cursor-pointer ${location.pathname === "/blogs" ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
-            Blogs
+          <Link to={"/articles"} onClick={() => { window.scrollTo(0, 0); }} className={`transition-all duration-200 cursor-pointer ${location.pathname === "/articles" || location.pathname.startsWith("/articles/") ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
+            Articls
           </Link>
           <Link to={"/about-us"} onClick={() => { window.scrollTo(0, 0); }} className={`transition-all duration-200 cursor-pointer ${location.pathname === "/about-us" ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
             About Us
@@ -254,7 +254,7 @@ const Header = ({ wishlist, products = [], toggleWishlist, wishlistDropdownOpen,
                 <Link to={"/products"} onClick={() => { setMobileMenuOpen(false); window.scrollTo(0, 0); }} className={`py-2 text-left border-b border-slate-850 font-sans font-bold text-xs tracking-wider uppercase ${location.pathname === "products" ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
                   Products
                 </Link>
-                <Link to={"/blogs"} onClick={() => { setMobileMenuOpen(false); window.scrollTo(0, 0); }} className={`py-2 text-left border-b border-slate-850 font-sans font-bold text-xs tracking-wider uppercase ${location.pathname === "products" ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
+                <Link to={"/articles"} onClick={() => { setMobileMenuOpen(false); window.scrollTo(0, 0); }} className={`py-2 text-left border-b border-slate-850 font-sans font-bold text-xs tracking-wider uppercase ${location.pathname === "products" ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
                   Blogs
                 </Link>
                 <Link to={"/about-us"} onClick={() => { setMobileMenuOpen(false); window.scrollTo(0, 0); }} className={`py-2 text-left border-b border-slate-850 font-sans font-bold text-xs tracking-wider uppercase ${location.pathname === "about" ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>

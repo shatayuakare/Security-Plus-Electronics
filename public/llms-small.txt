@@ -6,7 +6,7 @@
 
 - https://securityplus.in/: Main storefront.
 - https://securityplus.in/product: Product
-- https://securityplus.in/blogs: updates and blogs/ articles
+- https://securityplus.in/articles: updates and blogs/ articles
 - https://securityplus.in/about: about,
 - https://securityplus.in/gallary: gallery and contact content.
 - https://securityplus.in/: Official Security Plus Electronics site.
@@ -27,7 +27,7 @@
 
 ## Current Content
 
-- https://securityplus.in/blogs: product arrivals and security/technology updates.
+- https://securityplus.in/articles: product arrivals and security/technology updates.
 - https://securityplus.in/about: business overview.
 - https://securityplus.in/contact: contact/location.
 - https://securityplus.in/gallery: images.

@@ -177,7 +177,7 @@ const Footer = () => {
                                 </Link>
 
                                 <Link
-                                    to="blogs"
+                                    to="articles"
                                     onClick={() => {
                                         window.scrollTo({
                                             top: 0,

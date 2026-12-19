@@ -115,7 +115,7 @@ Recent public update topics around 2026-09-16 through 2026-09-22 include:
 - CP PLUS 4G Single Lens PT Camera — Sep 16, 2026.
 
 Update index:
-https://woston.in/blogs
+https://woston.in/articles
 
 The update stream contains additional educational, product and business posts, including CCTV selection guides, Woston surveillance products, installation/service topics, networking, storage and security technology.
 
@@ -134,7 +134,7 @@ https://securityplus.in/about
 Business overview and positioning.
 
 ### Latest Updates/ Blogs
-https://securityplus.in/blogs
+https://securityplus.in/articles
 News, product arrivals and educational/security content.
 
 ### Gallery
