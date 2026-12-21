@@ -1,7 +1,7 @@
 import "./index.css";
 import { useState, useEffect, useRef, lazy, Suspense } from "react";
 import axios from "axios";
-import { X, Sparkles } from "lucide-react";
+import { X, Sparkles, RefreshCw } from "lucide-react";
 import { motion, AnimatePresence, useScroll, useSpring } from "motion/react";
 import { Navigate, Route, Routes, useLocation } from "react-router-dom"
 // import { SEOManager } from "./components/SEOManager";
@@ -486,7 +486,7 @@ function App() {
 
     return (
       <motion.div
-        className="fixed top-0 left-0 right-0 hidden md:h-[1px] bg-sky-500 origin-left z-[9999] pointer-events-none"
+        className="fixed top-0 left-0 right-0 hidden md:h-px bg-sky-500 origin-left z-9999 pointer-events-none"
         style={{ scaleX }}
       />
     );
@@ -499,7 +499,13 @@ function App() {
       <Header wishlist={wishlist} products={products} toggleWishlist={toggleWishlist} wishlistDropdownOpen={wishlistDropdownOpen} setWishlistDropdownOpen={setWishlistDropdownOpen} dropdownSubView={dropdownSubView} setDropdownSubView={setDropdownSubView} setToastMessage={setToastMessage} setSelectedProductForQuickView={setSelectedProductForQuickView} mobileMenuOpen={mobileMenuOpen} setMobileMenuOpen={setMobileMenuOpen} inquiryList={inquiryList} accountRef={accountRef} mobileHamburgerRef={mobileHamburgerRef} mobileMenuRef={mobileMenuRef} />
 
       <main className={location.pathname === "/" ? "pt-0 bg-[#070913]" : "pt-20 bg-white"}>
-        <Suspense fallback={<div className="min-h-screen h-[100vh] bg-black text-white flex items-center justify-center" style={{ fontFamily: 'sans-serif' }}>Loading...</div>}>
+        <Suspense fallback={<div className="bg-white h-screen min-h-screen content-center">
+          <RefreshCw
+            className="animate-spin mx-auto text-sky-600"
+            size={40}
+          />
+          <div className="my-10 text-center ">Loading Page...</div>
+        </div>}>
           <Routes>
             <Route path="/" element={<motion.div {...fadeIn} initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
               <Hero heroSlideIndex={heroSlideIndex} setShowroomExperience={setShowroomExperience} setHeroSlideIndex={setHeroSlideIndex} setShowroomModalOpen={setShowroomModalOpen} />

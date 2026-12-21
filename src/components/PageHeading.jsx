@@ -1,5 +1,3 @@
-import React from 'react'
-
 
 const PageHeading = ({ tagline, title, description }) => {
     const PRIMARY_COLOR = "#0B1F4D";

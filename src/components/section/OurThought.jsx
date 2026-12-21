@@ -143,7 +143,7 @@ const OurThought = () => {
 
                                         {/* FEATURED IMAGE */}
 
-                                        <div className="relative aspect-square bg-slate-100 overflow-hidden">
+                                        <div className="relative aspect-5/4 bg-slate-100 overflow-hidden">
 
                                             {image ? (
                                                 <img

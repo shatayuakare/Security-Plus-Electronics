@@ -96,10 +96,17 @@ export default function ContactUs({ setToastMessage, setContactData }) {
                 </div>
                 <h4 className="text-base font-extrabold text-slate-950 font-sans">WhatsApp Chat</h4>
                 <p className="text-xs text-slate-500 font-sans">Connect 24/7 for immediate hardware queries, stock availability, and instant tech support.</p>
-                <Link to="https://wa.me/securitypluselectronics" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-mono text-sm font-bold text-emerald-600 hover:text-emerald-700 hover:underline mt-1">
-                  +91 9373456746
-                  <ExternalLink className="h-3 w-3" />
-                </Link>
+
+                <div className="flex md:gap-8">
+                  <Link to="https://wa.me/securitypluselectronics" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-mono text-sm font-bold text-emerald-600 hover:text-emerald-700 mt-1">
+                    <ExternalLink className="h-3 w-3" />
+                    +91 9373456746
+                  </Link>
+                  <Link to="https://wa.me/919011964620" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-mono text-sm font-bold text-emerald-600 hover:text-emerald-700 mt-1">
+                    <ExternalLink className="h-3 w-3" />
+                    +91 9011964620
+                  </Link>
+                </div>
               </div>
             </div>
 
@@ -111,26 +118,12 @@ export default function ContactUs({ setToastMessage, setContactData }) {
                 <span className="text-[9px] font-bold text-primary uppercase tracking-wider block">ON-CALL TELEPHONY SUPPORT</span>
                 <h4 className="text-base font-extrabold text-slate-950 font-sans">Direct Calling Lines</h4>
                 <p className="text-xs text-slate-500 font-sans">Speak directly with our support desk or schedule technician dispatches.</p>
-                <div className="space-y-1 pt-1 font-mono text-sm font-bold text-slate-800">
-                  <Link to="{tel:+918446530836}" className="block hover:text-primary transition-colors">+91 8446530836</Link>
-                  <Link to="{tel:+917264892247}" className="block hover:text-primary transition-colors">+91 7264892247</Link>
+                <div className="flex md:gap-8 font-mono text-sm font-bold text-slate-800">
+                  <Link to="{tel:+918446530836}" className="block text-primary hover:text-primary-hover transition-colors">+91 8446530836</Link>
+                  <Link to="{tel:+917264892247}" className="block text-primary hover:text-primary-hover transition-colors">+91 7264892247</Link>
                 </div>
               </div>
             </div>
-
-            {/* <div className="bg-white p-6 border border-slate-200 rounded-2xl shadow-sm flex items-start gap-4 transition-all hover:border-orange-300">
-              <div className="w-10 h-10 rounded-xl bg-orange-50 text-orange-600 flex items-center justify-center shrink-0">
-                <Building className="h-5 w-5" />
-              </div>
-              <div className="space-y-1.5">
-                <span className="text-[9px] font-bold text-orange-600 uppercase tracking-wider block">SHOWROOM & SALES HOTLINE</span>
-                <h4 className="text-base font-extrabold text-slate-950 font-sans">Inquiry Channe</h4>
-                <p className="text-xs text-slate-500 font-sans">Call to request custom pricing quotes, bulk orders, or arrange corporate visits.</p>
-                <Link to="tel:9373456746" className="inline-block font-mono text-sm font-bold text-orange-600 hover:text-orange-700 hover:underline mt-1">
-                  +91 9373456746
-                </Link>
-              </div>
-            </div> */}
 
             <div className="bg-white p-6 border border-slate-200 rounded-2xl shadow-sm space-y-3.5 flex-1 flex flex-col justify-between">
               <div className="space-y-3">
@@ -141,14 +134,17 @@ export default function ContactUs({ setToastMessage, setContactData }) {
                 <p className="text-xs text-slate-500 leading-relaxed font-sans">
                   Besides P.S. Home Appliances, Main Rd, opposite Naresh Hardware, Sahu Colony, Sitabuldi, Nagpur, Maharashtra 440012
                 </p>
-                <div className="flex items-center gap-2 text-xs text-slate-500">
-                  <Mail className="h-3.5 w-3.5 text-slate-400" />
-                  <Link to={"mailto:info@securityplus.in"} className="hover:underline hover:text-primary font-mono">info@securityplus.in</Link>
+                <div className="flex  gap-4 text-sm">
+                  <Link to={"mailto:info@securityplus.in"} className="text-primary hover:text-primary-hover font-mono flex items-center gap-1">
+                    <Mail className="h-3.5 w-3.5 text-slate-400" />
+                    <span>info@securityplus.in</span>
+                  </Link>
 
-                </div>
-                <div className="flex items-center gap-2 text-xs text-slate-500">
-                  <Mail className="h-3.5 w-3.5 text-slate-400" />
-                  <Link to={"mailto:admin@securityplus.in"} className="hover:underline hover:text-primary font-mono">admin@securityplus.in</Link>
+                  <Link to={"mailto:admin@securityplus.in"} className="text-primary hover:text-primary-hover font-mono gap-1 flex items-center">
+                    <Mail className="h-3.5 w-3.5 text-slate-400" />
+                    <span>admin@securityplus.in</span>
+                  </Link>
+
                 </div>
               </div>
 

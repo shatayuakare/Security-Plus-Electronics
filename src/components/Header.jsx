@@ -44,16 +44,16 @@ const Header = ({ wishlist, products = [], toggleWishlist, wishlistDropdownOpen,
               <img alt="Security Plus Electronics Logo" className="h-full w-full object-cover drop-shadow-[0_0_12px_rgba(255,255,255,0.4)] hover:drop-shadow-white transition-all duration-300" src={companyData.logo} referrerPolicy="no-referrer" fetchPriority="high" />
             </div>
             <div>
-              <h2 className="text-lg md:text-xl focus:boder-0 focus:outline-0 font-extrabold text-white uppercase tracking-tight font-sans">
+              <h2 className="text-lg md:text-xl text-center focus:boder-0 focus:outline-0 font-extrabold text-white uppercase tracking-wider font-sans">
                 Security Plus
               </h2>
 
               <div className="flex items-center gap-2">
-                <span className="h-px w-9 md:w-11 bg-sky-700"></span>
+                <span className="h-px w-8.5 md:w-11 bg-sky-700"></span>
                 <span className="text-[9px] font-bold text-sky-400 uppercase tracking-[0.2em] font-sans">
                   CCTV Mall
                 </span>
-                <span className="h-px w-9 md:w-11 bg-sky-700"></span>
+                <span className="h-px w-8.5 md:w-11 bg-sky-700"></span>
               </div>
             </div>
           </div>
@@ -251,16 +251,16 @@ const Header = ({ wishlist, products = [], toggleWishlist, wishlistDropdownOpen,
                 <Link to={"/"} onClick={() => { setMobileMenuOpen(false); window.scrollTo(0, 0); }} className={`py-2 text-left border-b border-slate-850 font-sans font-bold text-xs tracking-wider uppercase ${location.pathname === "/" ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
                   Home
                 </Link>
-                <Link to={"/products"} onClick={() => { setMobileMenuOpen(false); window.scrollTo(0, 0); }} className={`py-2 text-left border-b border-slate-850 font-sans font-bold text-xs tracking-wider uppercase ${location.pathname === "products" ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
+                <Link to={"/products"} onClick={() => { setMobileMenuOpen(false); window.scrollTo(0, 0); }} className={`py-2 text-left border-b border-slate-850 font-sans font-bold text-xs tracking-wider uppercase ${location.pathname === "/products" || location.pathname.startsWith("/products/") ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
                   Products
                 </Link>
-                <Link to={"/articles"} onClick={() => { setMobileMenuOpen(false); window.scrollTo(0, 0); }} className={`py-2 text-left border-b border-slate-850 font-sans font-bold text-xs tracking-wider uppercase ${location.pathname === "products" ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
+                <Link to={"/articles"} onClick={() => { setMobileMenuOpen(false); window.scrollTo(0, 0); }} className={`py-2 text-left border-b border-slate-850 font-sans font-bold text-xs tracking-wider uppercase ${location.pathname === "/articles" || location.pathname.startsWith("/articles/") ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
                   Article
                 </Link>
-                <Link to={"/about-us"} onClick={() => { setMobileMenuOpen(false); window.scrollTo(0, 0); }} className={`py-2 text-left border-b border-slate-850 font-sans font-bold text-xs tracking-wider uppercase ${location.pathname === "about" ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
+                <Link to={"/about-us"} onClick={() => { setMobileMenuOpen(false); window.scrollTo(0, 0); }} className={`py-2 text-left border-b border-slate-850 font-sans font-bold text-xs tracking-wider uppercase ${location.pathname === "/about-us" ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
                   About Us
                 </Link>
-                <Link to={"/contact"} onClick={() => { setMobileMenuOpen(false); window.scrollTo(0, 0); }} className={`py-2 text-left border-b border-slate-850 font-sans font-bold text-xs tracking-wider uppercase ${location.pathname === "contact" ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
+                <Link to={"/contact"} onClick={() => { setMobileMenuOpen(false); window.scrollTo(0, 0); }} className={`py-2 text-left border-b border-slate-850 font-sans font-bold text-xs tracking-wider uppercase ${location.pathname === "/contact" ? "text-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
                   Contact Us
                 </Link>
               </div>

@@ -605,7 +605,7 @@ function App() {
       <main className={location.pathname === "/" ? "pt-0 bg-[#070913]" : "pt-20 bg-white"}>
         <Suspense fallback={<div className="min-h-screen h-[100vh] bg-black text-white flex items-center justify-center" style={{ fontFamily: 'sans-serif' }}>Loading...</div>}>
           <Routes>
-            <Route path="/" element={<motion.div {...fadeIn} initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
+            <Route path="/" element={<m.div  {...fadeIn} initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
               <Hero heroSlideIndex={heroSlideIndex} setShowroomExperience={setShowroomExperience} setHeroSlideIndex={setHeroSlideIndex} setShowroomModalOpen={setShowroomModalOpen} />
 
               <Suspense fallback={<div className="min-h-50" />}>
@@ -626,7 +626,7 @@ function App() {
               <Suspense fallback={<div className="min-h-[50vh]" />}>
                 <FAQSection />
               </Suspense>
-            </motion.div>} />
+            </m.div>} />
 
             <Route path="/products" element={<Products products={products} toggleWishlist={toggleWishlist} setInquiryList={setInquiryList} setCurrentPage={setCurrentPage} wishlist={wishlist} currentPage={currentPage} setSelectedProductForQuickView={setSelectedProductForQuickView} />} />
             <Route path="/blogs" element={<Blogs setToastMessage={setToastMessage} setSelectedBlog={setSelectedBlog} />} />
@@ -686,7 +686,7 @@ function App() {
       </Suspense>
       <Suspense fallback={<div className="min-h-screen bg-black" />}>
         <AnimatePresence>
-          {toastMessage && (<motion.div {...fadeInUp} initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: 20 }} className="fixed bottom-6 left-4 right-4 md:left-1/2 md:-translate-x-1/2 md:right-auto z-50 w-auto md:w-120 bg-slate-900/95 backdrop-blur-md text-white p-3.5 rounded-xl border border-slate-800 flex items-start gap-3 shadow-2xl">
+          {toastMessage && (<m.div  {...fadeInUp} initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: 20 }} className="fixed bottom-6 left-4 right-4 md:left-1/2 md:-translate-x-1/2 md:right-auto z-50 w-auto md:w-120 bg-slate-900/95 backdrop-blur-md text-white p-3.5 rounded-xl border border-slate-800 flex items-start gap-3 shadow-2xl">
             <Sparkles className="h-4 w-4 text-primary shrink-0 mt-0.5 animate-pulse" />
             <div className="flex-1 min-w-0">
               <span className="font-mono font-bold text-[9px] tracking-widest text-sky-400 uppercase block">SYSTEM SENTINEL GUARD</span>
@@ -695,7 +695,7 @@ function App() {
             <button id="closeBtn" aria-label="Close Button" onClick={() => setToastMessage(null)} className="text-slate-400 hover:text-white shrink-0 cursor-pointer p-0.5">
               <X className="h-3.5 w-3.5" />
             </button>
-          </motion.div>)}
+          </m.div>)}
         </AnimatePresence>
         {/* quick view Blog modal */}
       </Suspense>

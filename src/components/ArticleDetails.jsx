@@ -13,9 +13,7 @@ import {
     Check,
 } from "lucide-react";
 import {
-    motion,
-    useScroll,
-    useTransform,
+    motion
 } from "motion/react";
 
 const WORDPRESS_API =
@@ -239,7 +237,7 @@ export default function ArticleDetails() {
     const readTime = calculateReadTime(content);
 
     return (
-        <main className="bg-[#F5F7FA] min-h-screen text-slate-800">
+        <main className="bg-[#F5F7FA] min-h-screen text-slate-800 pb-10">
             {/* EDITORIAL HERO */}
             <section className="relative overflow-hidden bg-[#F4F7FB]">
                 {/* Subtle background detail */}
@@ -322,57 +320,60 @@ export default function ArticleDetails() {
                 </div>
 
                 {/* FEATURED IMAGE */}
-                {featuredImage && (
-                    <div
-                        ref={heroRef}
-                        className="relative max-w-[1440px] mx-auto px-4 sm:px-8 pb-0"
-                    >
-                        <motion.div
-                            initial={{ opacity: 0, y: 25 }}
-                            animate={{ opacity: 1, y: 0 }}
-                            transition={{
-                                duration: 0.8,
-                                delay: 0.2,
-                            }}
-                            className="relative h-[280px] sm:h-[420px] lg:h-[560px] overflow-hidden rounded-2xl sm:rounded-3xl bg-slate-200 shadow-[0_20px_60px_rgba(15,35,65,0.12)]"
-                        >
-                            <motion.img
-                                src={featuredImage}
-                                alt={imageAlt}
-                                className="absolute inset-0 hover:scale-105 w-full h-full"
-                                fetchPriority="high"
-                                decoding="async"
-                            />
 
-                            {/* Subtle image overlay */}
-                            <div className="absolute inset-0 bg-gradient-to-t from-[#071A3B]/30 via-transparent to-transparent pointer-events-none" />
-
-                            {/* FEATURED LABEL */}
-                            <div className="absolute bottom-6 left-6 sm:bottom-9 sm:left-9">
-                                <span className="inline-flex items-center gap-2 bg-white/95 backdrop-blur-md border border-white/50 text-[#0B1F4D] text-[10px] font-extrabold uppercase tracking-[0.16em] px-4 py-2.5 rounded-full shadow-lg">
-                                    <span className="w-1.5 h-1.5 rounded-full bg-sky-600" />
-                                    Featured Article
-                                </span>
-                            </div>
-                        </motion.div>
-                    </div>
-                )}
 
             </section>
 
 
             {/* ARTICLE CONTENT AREA */}
-            <section className="relative max-w-7xl mx-auto px-5 sm:px-8 py-12 lg:py-20">
+            <section className="relative max-w-7xl mx-auto px-5 sm:px-8">
                 <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_250px] gap-12 lg:gap-16">
                     {/* MAIN ARTICLE */}
                     <article className="min-w-0">
+                        {featuredImage && (
+                            <div
+                                ref={heroRef}
+                                className="relative mx-auto lg:px-4 pb-0"
+                            >
+                                <motion.div
+                                    initial={{ opacity: 0, y: 25 }}
+                                    animate={{ opacity: 1, y: 0 }}
+                                    transition={{
+                                        duration: 0.8,
+                                        delay: 0.2,
+                                    }}
+                                    className="relative group aspect-5/4 overflow-hidden rounded-2xl sm:rounded-3xl bg-slate-200 shadow-[0_20px_60px_rgba(15,35,65,0.12)]"
+                                >
+                                    <motion.img
+                                        src={featuredImage}
+                                        alt={imageAlt}
+                                        className="absolute inset-0 object-cover group-hover:scale-105 transition-transform duration-500 w-full h-full"
+                                        fetchPriority="high"
+                                        decoding="async"
+                                    />
+
+                                    {/* Subtle image overlay */}
+                                    <div className="absolute inset-0 bg-gradient-to-t from-[#071A3B]/30 via-transparent to-transparent pointer-events-none" />
+
+                                    {/* FEATURED LABEL */}
+                                    <div className="absolute bottom-6 left-6 sm:bottom-9 sm:left-9">
+                                        <span className="inline-flex items-center gap-2 bg-white/95 backdrop-blur-md border border-white/50 text-[#0B1F4D] text-[10px] font-extrabold uppercase tracking-[0.16em] px-4 py-2.5 rounded-full shadow-lg">
+                                            <span className="w-1.5 h-1.5 rounded-full bg-sky-600" />
+                                            Featured Article
+                                        </span>
+                                    </div>
+                                </motion.div>
+                            </div>
+                        )}
+
+
                         {/* ARTICLE INTRO */}
                         <motion.div
                             initial={{ opacity: 0, y: 25 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true, amount: 0.2 }}
                             transition={{ duration: 0.65 }}
-                            className="mb-10 pb-8 border-b border-slate-200"
+                            className="pb-4 lg:pb-8 mt-10 lg:mt-20 border-b border-slate-200"
                         >
                             <div className="flex items-center gap-3">
                                 <span className="w-10 h-[2px] bg-sky-500" />
@@ -403,13 +404,14 @@ export default function ArticleDetails() {
                                 [&_h2]:font-extrabold
                                 [&_h2]:tracking-tight
                                 [&_h2]:text-[#0B1F4D]
-                                [&_h2]:mt-14
+                                [&_h2]:mt-6
                                 [&_h2]:mb-6
 
                                 [&_h3]:text-xl
                                 [&_h3]:font-bold
                                 [&_h3]:text-[#0B1F4D]
-                                [&_h3]:mt-10
+                                [&_h3]:mt-4
+                                lg:[&_h3]:mt-10
                                 [&_h3]:mb-4
 
                                 [&_h4]:text-lg
@@ -530,9 +532,7 @@ export default function ArticleDetails() {
 
                     {/* STICKY SIDEBAR */}
                     <aside className="hidden lg:block">
-
                         <div className="sticky top-28 space-y-6">
-
                             {/* SHARE CARD */}
                             <div className="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
 

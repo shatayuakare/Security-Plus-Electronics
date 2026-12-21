@@ -549,13 +549,13 @@ const Articles = ({
 
                       {/* IMAGE */}
                       {post.image && (
-                        <div className="sm:w-56 md:w-64 shrink-0 overflow-hidden bg-slate-100">
+                        <div className="md:w-64 w-full aspect-5/3.5 shrink-0 overflow-hidden bg-slate-100">
 
                           <img
                             src={post.image}
                             alt={post.title}
                             loading="lazy"
-                            className="w-full h-56 sm:h-full min-h-56 object-cover group-hover:scale-105 transition-transform duration-500"
+                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                           />
 
                         </div>

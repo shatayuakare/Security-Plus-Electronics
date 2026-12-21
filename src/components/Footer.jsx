@@ -17,20 +17,17 @@ const Footer = () => {
                                             <img alt="Security Plus Electronics Logo" className="h-full w-full object-cover drop-shadow-[0_0_12px_rgba(255,255,255,0.4)] hover:drop-shadow-white transition-all duration-300" src={companyData.logo} referrerPolicy="no-referrer" />
                                         </div>
                                         <div>
-                                            <h2 className="text-2xl md:text-2xl font-extrabold text-white uppercase tracking-tight font-sans">
+                                            <h2 className="text-lg md:text-xl text-center focus:boder-0 focus:outline-0 font-extrabold text-white uppercase tracking-wider font-sans">
                                                 Security Plus
                                             </h2>
+
                                             <div className="flex items-center gap-2">
-
-                                                <span className="h-px w-14.5 bg-sky-700"></span>
-
-                                                <span className="text-[10px] font-bold text-sky-300 uppercase tracking-[0.2em] font-sans">
+                                                <span className="h-px w-8.5 md:w-11 bg-sky-700"></span>
+                                                <span className="text-[9px] font-bold text-sky-400 uppercase tracking-[0.2em] font-sans">
                                                     CCTV Mall
                                                 </span>
-                                                <span className="h-px w-14.5 bg-sky-700"></span>
-
+                                                <span className="h-px w-8.5 md:w-11 bg-sky-700"></span>
                                             </div>
-
                                         </div>
                                     </div>
                                 </Link>
@@ -46,14 +43,14 @@ const Footer = () => {
 
 
                             {/* Location */}
-                            <div className="flex items-center gap-2 mt-6">
+                            <div className="inline-flex gap-2 mt-6">
 
-                                <div className="w-10 h-10 rounded-lg bg-sky-700/10 border border-sky-500/20 flex items-center justify-center">
+                                <div className="h-11 aspect-square flex items-center justify-center rounded-lg bg-sky-700/10 border border-sky-500/20 ">
                                     <MapPin className="rounded-full text-sky-300" />
                                 </div>
 
-                                <span className="text-[9px] font-semibold text-slate-300 tracking-widest font-sans">
-                                    Beside of Anand Bekari, Opposite of Naresh Hardware, Sitabuldi Main Road, Nagpur, MAHARASHTRA, INDIA
+                                <span className="text-[12px] font-semibold text-slate-300 tracking-wide font-sans">
+                                    {companyData?.address?.landmark}, {companyData?.address?.street}, {companyData?.address?.city}, {companyData?.address?.state}, (Pin Code - {companyData?.address?.pin})
                                 </span>
 
                             </div>
@@ -135,7 +132,7 @@ const Footer = () => {
                             <div className="flex flex-col gap-3">
 
                                 <Link
-                                    to="about"
+                                    to="/about-us"
                                     onClick={() => {
                                         window.scrollTo({
                                             top: 0,
@@ -149,7 +146,7 @@ const Footer = () => {
                                 </Link>
 
                                 <Link
-                                    to="gallery"
+                                    to="/gallery"
                                     onClick={() => {
                                         window.scrollTo({
                                             top: 0,
@@ -163,7 +160,7 @@ const Footer = () => {
                                 </Link>
 
                                 <Link
-                                    to="career"
+                                    to="/career"
                                     onClick={() => {
                                         window.scrollTo({
                                             top: 0,
@@ -177,7 +174,7 @@ const Footer = () => {
                                 </Link>
 
                                 <Link
-                                    to="articles"
+                                    to="/articles"
                                     onClick={() => {
                                         window.scrollTo({
                                             top: 0,

@@ -94,11 +94,18 @@ const ProductCategories = ({ loadedImages, setLoadedImages }) => {
 
               <Link to={"/products"} onClick={() => {
                 window.scrollTo({ top: 0, behavior: "smooth" });
-              }} className="bg-[#075985] hover:bg-[#064c72] text-white px-8 py-4 font-sans font-bold text-xs tracking-widest uppercase rounded-xl shadow-lg shadow-primary/20 transition-all duration-300 text-center cursor-pointer"
+              }} className="bg-[#075985] hover:bg-[#064c72] text-white py-2 font-sans font-bold text-xs tracking-widest uppercase rounded-lg shadow-lg shadow-primary/20 transition-all duration-300 justify-center flex items-center gap-3 cursor-pointer"
               >
                 <span>EXPLORE PRODUCTS</span>
-                <ArrowRight className="h-4.5 w-4.5 -mt-1 font-bold" />
+                <ArrowRight className="h-4.5 w-4.5 font-bold" />
               </Link>
+              {/* <Link to={"/products"} onClick={() => {
+                window.scrollTo({ top: 0, behavior: "smooth" });
+              }} className="bg-[#075985] hover:bg-[#064c72] text-white px-8 py-2 font-sans font-bold text-xs tracking-widest uppercase rounded-xl shadow-lg shadow-primary/20 transition-all duration-300 text-center cursor-pointer"
+              >
+                <span>EXPLORE PRODUCTS</span>
+                <ArrowRight className="h-4.5 w-4.5 font-bold" />
+              </Link> */}
               {/* <Link to={"/products"} onClick={() => {
                 window.scrollTo({ top: 0, behavior: "smooth" });
               }} className="w-full py-3 bg-slate-50 hover:bg-primary text-primary hover:text-[#ffffff] border border-slate-200 hover:border-primary text-xs font-bold tracking-wider uppercase transition-all duration-300 rounded-xl cursor-pointer shadow flex items-center justify-center gap-2 hover:gap-6">
