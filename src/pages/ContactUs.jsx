@@ -3,6 +3,7 @@ import { motion } from "motion/react";
 import { MessageSquare, ExternalLink, Phone, MapPin, Mail, Clock, CheckCircle2 } from "lucide-react";
 import { Link } from "react-router-dom";
 import axios from "axios";
+import { companyData } from "../utils/Constant";
 const PageHeading = lazy(() => import("../components/PageHeading"));
 
 
@@ -137,12 +138,12 @@ export default function ContactUs({ setToastMessage, setContactData }) {
                 <div className="flex  gap-4 text-sm">
                   <Link to={"mailto:info@securityplus.in"} className="text-primary hover:text-primary-hover font-mono flex items-center gap-1">
                     <Mail className="h-3.5 w-3.5 text-slate-400" />
-                    <span>info@securityplus.in</span>
+                    <span>{companyData.supportEmail[0]}</span>
                   </Link>
 
                   <Link to={"mailto:admin@securityplus.in"} className="text-primary hover:text-primary-hover font-mono gap-1 flex items-center">
                     <Mail className="h-3.5 w-3.5 text-slate-400" />
-                    <span>admin@securityplus.in</span>
+                    <span>{companyData.supportEmail[1]}</span>
                   </Link>
 
                 </div>

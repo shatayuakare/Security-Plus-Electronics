@@ -342,7 +342,7 @@ export default function ArticleDetails() {
                                         duration: 0.8,
                                         delay: 0.2,
                                     }}
-                                    className="relative group aspect-5/4 overflow-hidden rounded-2xl sm:rounded-3xl bg-slate-200 shadow-[0_20px_60px_rgba(15,35,65,0.12)]"
+                                    className="relative group aspect-5/3 overflow-hidden rounded-2xl sm:rounded-3xl bg-slate-200 shadow-[0_20px_60px_rgba(15,35,65,0.12)]"
                                 >
                                     <motion.img
                                         src={featuredImage}

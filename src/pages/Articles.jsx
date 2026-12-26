@@ -549,7 +549,7 @@ const Articles = ({
 
                       {/* IMAGE */}
                       {post.image && (
-                        <div className="md:w-64 w-full aspect-5/3.5 shrink-0 overflow-hidden bg-slate-100">
+                        <div className="md:w-64 w-full aspect-5/3 shrink-0 overflow-hidden bg-slate-100">
 
                           <img
                             src={post.image}
@@ -604,7 +604,7 @@ const Articles = ({
                           <div className="flex items-center gap-2.5 min-w-0">
                             {post.authorAvatar ? (
                               <img
-                                srcSet={`$(logo)`}
+                                srcSet={`${logo}`}
                                 src={logo || post.authorAvatar}
                                 alt={post.author}
                                 sizes={`${post.sizes}`}
